@@ -38,6 +38,11 @@ a{color:inherit;text-decoration:none;}
 .hero-thesis{margin-top:38px;padding-top:26px;border-top:1px solid rgba(255,255,255,0.14);display:flex;align-items:baseline;gap:14px;max-width:600px;}
 .hero-thesis .big{font-family:'DM Serif Display',serif;font-size:40px;line-height:1;color:var(--accent);}
 .hero-thesis .txt{font-size:14.5px;color:rgba(255,255,255,0.72);line-height:1.5;}
+.hero-index{margin-top:38px;padding-top:26px;border-top:1px solid rgba(255,255,255,0.14);display:grid;grid-template-columns:repeat(4,1fr);gap:12px;}
+.hero-index a{display:flex;flex-direction:column;gap:5px;padding:14px 16px;border:1px solid rgba(255,255,255,0.16);border-radius:10px;color:#fff;transition:border-color .15s ease,background .15s ease,transform .15s ease;}
+.hero-index a:hover{border-color:var(--accent);background:rgba(255,255,255,0.04);transform:translateY(-1px);}
+.hero-index .hi-name{font-size:14.5px;font-weight:600;letter-spacing:-0.01em;}
+.hero-index .hi-desc{font-size:12px;color:rgba(255,255,255,0.6);line-height:1.4;}
 
 /* section scaffold */
 .wrap{max-width:940px;margin:0 auto;padding:0 32px;}
@@ -144,6 +149,7 @@ footer{background:var(--ink);color:rgba(255,255,255,0.5);margin-top:8px;}
     <a href="#destinations">Destinations</a>
     <a href="#animal-welfare">Animal welfare</a>
     <a href="#environment">Climate context</a>
+    <a href="hazards/">Climate Safety</a>
     <a href="#how-to-use">How to use</a>
   </nav>
 </div>
@@ -151,11 +157,13 @@ footer{background:var(--ink);color:rgba(255,255,255,0.5);margin-top:8px;}
 <section class="hero">
   <div class="hero-inner">
     <div class="hero-eyebrow">Sustainability Hub</div>
-    <h1 class="hero-title">Our destinations,<br><em>responsibly documented.</em></h1>
-    <p class="hero-sub">The best travel experiences come from knowing a destination deeply: its people, its pressures and its stories. These files are our team's guide to understanding Australia, and sharing it, with the care it deserves.</p>
-    <div class="hero-thesis">
-      <span class="big">80%</span>
-      <span class="txt">of where our clients travelled in FY 2025–26 is covered by the destination files in this library, selected directly from booking data, not perception.</span>
+    <h1 class="hero-title">Our team's guide to<br><em>responsible travel.</em></h1>
+    <p class="hero-sub">Everything the team needs to sell Australia responsibly: deep destination files, where we draw the line on animal welfare, the climate pressures on these places, and what to do when a hazard is near you.</p>
+    <div class="hero-index">
+      <a href="#destinations"><span class="hi-name">Destinations</span><span class="hi-desc">10 destination files</span></a>
+      <a href="#animal-welfare"><span class="hi-name">Animal welfare</span><span class="hi-desc">Our position &amp; scripts</span></a>
+      <a href="#environment"><span class="hi-name">Climate context</span><span class="hi-desc">Pressures on these places</span></a>
+      <a href="hazards/"><span class="hi-name">Climate Safety</span><span class="hi-desc">What to do in a hazard</span></a>
     </div>
   </div>
 </section>
@@ -167,6 +175,7 @@ footer{background:var(--ink);color:rgba(255,255,255,0.5);margin-top:8px;}
       <h2 class="sec-title">Destination files</h2>
       <span class="sec-meta">10 published — full top-10 coverage</span>
     </div>
+    <p class="sec-intro">These 10 files cover 80% of where our clients actually travelled in FY 2025–26, selected from booking data, not perception.</p>
     <div class="cards">
 <!-- SYDNEY -->
       <div class="card">
@@ -535,6 +544,12 @@ footer{background:var(--ink);color:rgba(255,255,255,0.5);margin-top:8px;}
       </div>
       <div class="env-affected"><span class="k">Destinations affected</span><span class="tag">Great Barrier Reef — all regions</span><span class="tag">Cairns &amp; surrounds</span><span class="tag">Whitsundays</span><span class="tag">Coral Sea</span></div>
       <a class="env-link" href="reef-bleaching.html" target="_blank">Read the impact on tourism →</a>
+    </div>
+
+    <div class="env-item">
+      <div class="env-head"><span class="env-tag">Staff</span><span class="env-name">Climate Safety — what to do when it's near you</span></div>
+      <p class="env-desc">Understanding these impacts is step one. When a hazard is actually near your home, the Climate Safety guide tells you what to do, for heatwaves, bushfire, severe storms, heavy rainfall, flooding and cyclones, on the official Australian Warning System.</p>
+      <a class="env-link" href="hazards/">Open the Climate Safety guide →</a>
     </div>
   </section>
 
