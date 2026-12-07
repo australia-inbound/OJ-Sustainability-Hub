@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Climate Safety</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+<style>
+/* OJ Sustainability Hub — Safety & Hazards. Action-first: hazards up top, levels collapsible, sticky 000 bar. */
+:root{
+  --ink:#1A1510; --paper:#FBF9F6; --surface:#FFFFFF; --muted:#8A7D70;
+  --hairline:#E7E0D8; --accent:#E8631A; --alert:#B23A2E;
+  --advice:#C8891B; --advice-bg:#FBF1DC; --advice-line:#EAD6A8;
+  --watch:#E8631A; --watch-bg:#FCE8DA; --watch-line:#F3CBAE;
+  --emerg:#B23A2E; --emerg-bg:#F7DED9; --emerg-line:#E7A79C;
+  --shadow:0 1px 2px rgba(26,21,16,.05),0 8px 24px rgba(26,21,16,.05);
+  --display:"DM Serif Display",Georgia,"Times New Roman",serif;
+  --body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  color-scheme:dark;
+  --ink:#F2EBE3; --paper:#17130F; --surface:#211B15; --muted:#A79A8C;
+  --hairline:#352B22; --accent:#F2772E; --alert:#E57264;
+  --advice:#E6B657; --advice-bg:#2A2212; --advice-line:#4A3C1E;
+  --watch:#F2772E; --watch-bg:#2E1E12; --watch-line:#50321C;
+  --emerg:#E57264; --emerg-bg:#2E1613; --emerg-line:#5A2A24;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35);
+}}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --ink:#F2EBE3; --paper:#17130F; --surface:#211B15; --muted:#A79A8C;
+  --hairline:#352B22; --accent:#F2772E; --alert:#E57264;
+  --advice:#E6B657; --advice-bg:#2A2212; --advice-line:#4A3C1E;
+  --watch:#F2772E; --watch-bg:#2E1E12; --watch-line:#50321C;
+  --emerg:#E57264; --emerg-bg:#2E1613; --emerg-line:#5A2A24;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:58px}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);line-height:1.5;-webkit-font-smoothing:antialiased;font-size:16px}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-wrap:balance;line-height:1.14;margin:0}
+p{margin:0 0 .75em}
+a{color:var(--accent);text-underline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.site-header{border-bottom:1px solid var(--hairline);background:var(--paper)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.oj-badge{width:30px;height:30px;border-radius:8px;background:var(--accent);color:#fff;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;flex:none;letter-spacing:.02em}
+.brand-name{font-family:var(--display);font-size:18px;line-height:1.05;display:flex;flex-direction:column}
+.brand-sub{font-family:var(--body);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:3px}
+.site-nav{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center}
+.site-nav a{font-size:13.5px;font-weight:600;color:var(--muted);text-decoration:none}
+.site-nav a:hover{color:var(--ink)}
+.site-nav a.current{color:var(--accent)}
+/* Sticky emergency bar */
+.emgbar{position:sticky;top:0;z-index:50;background:var(--emerg);color:#fff}
+:root[data-theme="dark"] .emgbar,@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .emgbar{color:#140b0a}}
+.emgbar .wrap{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding-top:9px;padding-bottom:9px;font-size:14px;font-weight:500}
+.emgbar a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
+.emgbar .sep{opacity:.5}
+@media(max-width:520px){.emgbar .sep{display:none}}
+</style>
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="../index.html">
+    <span class="oj-badge">OJ</span>
+    <span class="brand-name">Orange Journeys<span class="brand-sub">Sustainability Hub</span></span>
+  </a>
+  <nav class="site-nav" aria-label="Hub navigation">
+    <a href="../index.html#destinations">Destinations</a>
+    <a href="../index.html#animal-welfare">Animal welfare</a>
+    <a href="../index.html#environment">Climate context</a>
+    <a href="../index.html#how-to-use">How to use</a>
+    <a class="current" aria-current="page" href="#hazards">Climate Safety</a>
+  </nav>
+</div></header>
+<div class="emgbar"><div class="wrap">
+  <span>In immediate danger, call <a href="tel:000">000</a></span>
+  <span class="sep">·</span>
+  <span>Flood &amp; storm help, SES <a href="tel:132500">132 500</a></span>
+</div></div>
+
+<style>
+.masthead{padding:30px 0 24px;border-bottom:1px solid var(--hairline)}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:13px}
+.masthead h1{font-size:clamp(29px,6vw,44px)}
+.purpose{font-size:clamp(15.5px,2.3vw,17px);color:var(--ink);opacity:.9;max-width:60ch;margin-top:11px}
+.authority{font-size:13px;color:var(--muted);margin-top:12px;max-width:60ch}
+.mast-cta{display:inline-block;margin-top:16px;font-size:14.5px;font-weight:600;color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;padding:8px 16px}
+.mast-cta:hover{background:var(--accent);color:#fff}
+:root[data-theme="dark"] .mast-cta:hover,@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .mast-cta:hover{color:#140b0a}}
+.reviewed{font-size:12.5px;color:var(--muted);margin-top:16px}
+</style>
+<header class="masthead"><div class="wrap">
+  <div class="eyebrow">Orange Journeys · Sustainability Hub</div>
+  <h1>Climate Safety</h1>
+  <p class="purpose">Your natural hazard action guide: what to do when a climate hazard is near you. This guide helps you act on official warnings. It does not replace them, so always follow the instructions emergency services issue for your area.</p>
+  <p class="authority">Actions follow the Australian Warning System, the Bureau of Meteorology and state emergency services.</p>
+  <a class="mast-cta" href="#watch">First time here? Set up your alerts &#8594;</a>
+  <p class="reviewed">For home-based staff, all states · Last reviewed December 2026</p>
+</div></header>
+
+<style>
+section{padding:32px 0;border-bottom:1px solid var(--hairline)}
+.kicker{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:10px}
+section h2{font-size:clamp(23px,4vw,30px);margin-bottom:6px}
+.sub{color:var(--muted);max-width:64ch;margin-bottom:20px}
+/* compact level legend */
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.chip{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;border:1px solid var(--hairline);border-radius:999px;padding:6px 13px;background:var(--surface)}
+.chip .cd{width:10px;height:10px;border-radius:50%;flex:none}
+.chip b{font-weight:700}.chip span{color:var(--muted)}
+.chip.advice .cd{background:var(--advice)}.chip.advice b{color:var(--advice)}
+.chip.watch .cd{background:var(--watch)}.chip.watch b{color:var(--watch)}
+.chip.emerg .cd{background:var(--emerg)}.chip.emerg b{color:var(--emerg)}
+details.levels{border:1px solid var(--hairline);border-radius:10px;background:var(--surface);margin-bottom:22px;overflow:hidden}
+details.levels>summary{cursor:pointer;list-style:none;padding:12px 16px;font-size:14px;font-weight:600;color:var(--ink);display:flex;align-items:center;gap:8px}
+details.levels>summary::-webkit-details-marker{display:none}
+details.levels>summary::before{content:"+";color:var(--accent);font-weight:700;font-size:17px;line-height:1}
+details.levels[open]>summary::before{content:"\2013"}
+.levels-body{padding:2px 16px 16px}
+.levels-body p{font-size:14.5px;margin:6px 0}
+.levels-body .emph{border-left:3px solid var(--accent);padding-left:12px;color:var(--ink)}
+</style>
+<section id="hazards"><div class="wrap">
+  <div class="kicker">What to do</div>
+  <h2>By hazard</h2>
+  <p class="sub">Pick the hazard you're facing. Each follows the three warning levels, with the specifics that matter for that hazard.</p>
+
+  <div class="legend">
+    <span class="chip advice"><span class="cd"></span><b>Advice</b><span>stay informed</span></span>
+    <span class="chip watch"><span class="cd"></span><b>Watch &amp; Act</b><span>act now</span></span>
+    <span class="chip emerg"><span class="cd"></span><b>Emergency</b><span>act immediately</span></span>
+  </div>
+  <details class="levels">
+    <summary>What the warning levels mean</summary>
+    <div class="levels-body">
+      <p><b>Advice (yellow).</b> An incident has started and you are not in danger yet. Stay informed and start preparing.</p>
+      <p><b>Watch and Act (orange).</b> Conditions are getting worse and you may be at risk. Act now.</p>
+      <p><b>Emergency Warning (red).</b> You are in danger right now. Do exactly what the alert says.</p>
+      <p class="emph"><b>The one thing to remember:</b> act at Watch and Act, not at Emergency Warning. People get into trouble waiting for the red alert. Orange means move.</p>
+    </div>
+  </details>
+
+  <style>
+  .toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:20px}
+  .tabs{display:flex;flex-wrap:wrap;gap:8px}
+  .tab{font-family:var(--body);font-size:15px;font-weight:600;color:var(--muted);background:var(--surface);border:1px solid var(--hairline);border-radius:999px;padding:9px 16px;cursor:pointer;transition:all .15s}
+  .tab:hover{color:var(--ink);border-color:var(--muted)}
+  .tab[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+  :root[data-theme="dark"] .tab[aria-selected="true"],@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .tab[aria-selected="true"]{color:#140b0a}}
+  .tab:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .tb-controls{display:flex;gap:8px}
+  .btn{font-family:var(--body);font-size:13.5px;font-weight:600;color:var(--muted);background:none;border:1px solid var(--hairline);border-radius:8px;padding:8px 13px;cursor:pointer}
+  .btn:hover{color:var(--ink);border-color:var(--muted)}
+  .btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .showall .tabs{opacity:.5;pointer-events:none}
+  .panel{display:none}
+  .panel.on{display:block}
+  .showall .panel{display:block;padding-bottom:26px;margin-bottom:26px;border-bottom:1px solid var(--hairline)}
+  .showall .panel:last-child{border-bottom:none;margin-bottom:0}
+  .hz-title{display:none;font-size:22px;margin-bottom:12px}
+  .showall .hz-title{display:block}
+  .hz-intro{font-size:16.5px;max-width:64ch;margin-bottom:20px}
+  .block{margin-bottom:20px}
+  .block h3{font-size:18px;margin-bottom:12px;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+  .block h3 .pill{font-family:var(--body);font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:3px 9px;border-radius:999px}
+  .pill.advice{background:var(--advice-bg);color:var(--advice);border:1px solid var(--advice-line)}
+  .pill.watch{background:var(--watch-bg);color:var(--watch);border:1px solid var(--watch-line)}
+  .pill.emerg{background:var(--emerg-bg);color:var(--emerg);border:1px solid var(--emerg-line)}
+  ul.acts{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+  ul.acts li{position:relative;padding-left:24px;font-size:15.5px}
+  ul.acts li::before{content:"";position:absolute;left:4px;top:9px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+  .golden{background:var(--emerg-bg);border:1.5px solid var(--emerg-line);border-radius:12px;padding:15px 17px;margin:20px 0;display:flex;gap:12px;align-items:flex-start}
+  .golden svg{width:22px;height:22px;flex:none;margin-top:1px;color:var(--emerg)}
+  .golden .gt{font-size:15.5px;margin:0}.golden .gt strong{color:var(--emerg)}
+  .callhelp{font-size:14.5px;color:var(--muted);margin-top:4px}
+  .callhelp strong{color:var(--ink)}
+  .callhelp a{font-weight:700;white-space:nowrap}
+  .note{font-size:14.5px;color:var(--muted);margin-top:4px}
+  .note strong{color:var(--ink)}
+  </style>
+
+  <div class="toolbar">
+    <div class="tabs" role="tablist" aria-label="Hazards">
+      <button class="tab" role="tab" id="tab-heatwave" aria-controls="p-heatwave" aria-selected="false">Heatwave</button>
+      <button class="tab" role="tab" id="tab-bushfire" aria-controls="p-bushfire" aria-selected="false">Bushfire</button>
+      <button class="tab" role="tab" id="tab-severe-storm" aria-controls="p-severe-storm" aria-selected="false">Severe storm</button>
+      <button class="tab" role="tab" id="tab-heavy-rainfall" aria-controls="p-heavy-rainfall" aria-selected="false">Heavy rainfall</button>
+      <button class="tab" role="tab" id="tab-flooding" aria-controls="p-flooding" aria-selected="false">Flooding</button>
+      <button class="tab" role="tab" id="tab-cyclone" aria-controls="p-cyclone" aria-selected="false">Cyclone</button>
+    </div>
+    <div class="tb-controls">
+      <button class="btn" id="toggleAll" aria-pressed="false">Show all</button>
+      <button class="btn" id="printBtn">Print</button>
+    </div>
+  </div>
+
+  <!-- HEATWAVE -->
+  <div class="panel" id="p-heatwave" role="tabpanel" aria-labelledby="tab-heatwave">
+    <h3 class="hz-title">Heatwave</h3>
+    <p class="hz-intro">Heat is the deadliest natural hazard in Australia, and it rarely comes with an evacuation order. The danger is to your health, and to your ability to keep working safely from home. Watch the Bureau's heatwave warnings for your area.</p>
+    <div class="block">
+      <h3>Stay safe</h3>
+      <ul class="acts">
+        <li>Drink water regularly, before you feel thirsty. Go easy on alcohol and caffeine.</li>
+        <li>Stay in the coolest room or use air-conditioning. Close blinds and curtains against the sun.</li>
+        <li>Avoid exertion and being outdoors in the hottest part of the day, around 11am to 3pm.</li>
+        <li>Eat light, cool meals. Never leave anyone, or a pet, in a parked car.</li>
+        <li>Check on anyone more vulnerable: older people, young children, anyone with a health condition or living alone.</li>
+      </ul>
+    </div>
+    <div class="callout block">
+      <h3>Know when it has become serious</h3>
+      <ul class="acts">
+        <li><strong>Heat exhaustion</strong> (heavy sweating, dizziness, nausea, cramps, headache): stop, move somewhere cool, rest and sip water. Recover fully before doing anything else.</li>
+        <li><strong>Heat stroke</strong> (confusion, slurred speech, hot or dry skin, collapse) is a medical emergency: call <a href="tel:000">000</a> and cool the person down while you wait.</li>
+      </ul>
+    </div>
+    <div class="golden"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg><p class="gt"><strong>Heatwaves cause blackouts.</strong> If you lose power, air-conditioning or internet, you cannot safely keep working from home. Stop, move somewhere cool, and tell your manager.</p></div>
+    <p class="callhelp"><strong>Who to call:</strong> <a href="tel:000">000</a> for heat stroke or collapse.<br><strong>Watch:</strong> BOM Weather app and the BOM heatwave forecast map.</p>
+  </div>
+
+  <!-- BUSHFIRE -->
+  <div class="panel" id="p-bushfire" role="tabpanel" aria-labelledby="tab-bushfire">
+    <h3 class="hz-title">Bushfire</h3>
+    <p class="hz-intro">Bushfire is the hazard where leaving early saves lives. The safest option is almost always to leave before fire threatens, not to wait and see. Decide your trigger to leave in advance, and act on it.</p>
+    <div class="block">
+      <h3><span class="pill advice">Advice</span>Prepare and decide</h3>
+      <ul class="acts">
+        <li>Check the Fire Danger Rating and your state fire service or emergency app.</li>
+        <li>Review your bushfire plan and your trigger to leave.</li>
+        <li>Pack essentials, medication and documents. Keep covering clothing and sturdy shoes ready.</li>
+      </ul>
+    </div>
+    <div class="block">
+      <h3><span class="pill watch">Watch &amp; Act</span>Leave now</h3>
+      <ul class="acts">
+        <li>If your plan is to leave, this is the time, before roads and conditions deteriorate.</li>
+        <li>Do not wait to see flames. Keep monitoring continuously as you go.</li>
+      </ul>
+    </div>
+    <div class="block">
+      <h3><span class="pill emerg">Emergency Warning</span>You are in danger</h3>
+      <ul class="acts">
+        <li>If you have not left, it may be too late to leave safely. Take shelter from the fire front.</li>
+        <li>Call <a href="tel:000">000</a> if your life is at risk.</li>
+      </ul>
+    </div>
+    <div class="golden"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg><p class="gt"><strong>Leaving early is the safest choice.</strong> Waiting to see how it goes is how people get trapped on the road.</p></div>
+    <p class="note"><strong>Smoke:</strong> even far from a fire, bushfire smoke can affect air quality. Close up, run air-con on recirculate, and check the AirRater app. Take it seriously if you have a respiratory condition.</p>
+    <p class="callhelp"><strong>Who to call:</strong> <a href="tel:000">000</a> if life is in danger, or your state fire service's bushfire information line.<br><strong>Watch:</strong> your state fire service or emergency app, and the Fire Danger Rating.</p>
+  </div>
+
+  <!-- SEVERE STORM -->
+  <div class="panel" id="p-severe-storm" role="tabpanel" aria-labelledby="tab-severe-storm">
+    <h3 class="hz-title">Severe storm</h3>
+    <p class="hz-intro">Severe thunderstorms bring damaging winds, large hail, lightning and flash flooding, often with little notice. The Bureau issues Severe Thunderstorm Warnings, so act on them quickly.</p>
+    <div class="block">
+      <h3><span class="pill advice">Advice</span>Before it hits</h3>
+      <ul class="acts">
+        <li>Secure or bring in loose outdoor items.</li>
+        <li>Move your car under cover and away from trees.</li>
+        <li>Charge your phone and back up any critical work.</li>
+      </ul>
+    </div>
+    <div class="block">
+      <h3><span class="pill watch">Watch &amp; Act</span>During the storm</h3>
+      <ul class="acts">
+        <li>Stay indoors, away from windows. Do not shelter under trees.</li>
+        <li>Avoid driving. If you must, slow right down for reduced visibility and water on the road.</li>
+        <li>Unplug sensitive electronics if lightning is close.</li>
+      </ul>
+    </div>
+    <div class="golden"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg><p class="gt"><strong>Treat every fallen power line as live.</strong> Stay well clear, at least 8 metres, keep others away, and report it to your electricity provider or <a href="tel:000">000</a>.</p></div>
+    <p class="callhelp"><strong>Who to call:</strong> SES <a href="tel:132500">132 500</a> for storm damage, or <a href="tel:000">000</a> if life is in danger.<br><strong>Watch:</strong> BOM Severe Thunderstorm Warnings and your state emergency app.</p>
+  </div>
+
+  <!-- HEAVY RAINFALL -->
+  <div class="panel" id="p-heavy-rainfall" role="tabpanel" aria-labelledby="tab-heavy-rainfall">
+    <h3 class="hz-title">Heavy rainfall</h3>
+    <p class="hz-intro">Heavy rainfall is the early-warning window. The Bureau issues Severe Weather Warnings for it, and it is often what leads to flash flooding, road closures and dangerous driving. Use the time it gives you to prepare before conditions turn.</p>
+    <div class="block">
+      <h3><span class="pill advice">Advice</span>Prepare while you can</h3>
+      <ul class="acts">
+        <li>Check the BOM Weather app and your state emergency app for your area.</li>
+        <li>Move your car off low-lying ground and away from trees and drains.</li>
+        <li>Bring in or tie down loose outdoor items.</li>
+        <li>Clear gutters and downpipes, only if it is safe to do so.</li>
+        <li>Charge your phone and know where your emergency kit is.</li>
+      </ul>
+    </div>
+    <div class="block">
+      <h3><span class="pill watch">Watch &amp; Act</span>If it escalates</h3>
+      <ul class="acts">
+        <li>Avoid non-essential travel. Roads can close and flood with little notice.</li>
+        <li>Have an alternative route and somewhere safe to go.</li>
+        <li>Expect power and internet dropouts. Keep working only while it is safe to.</li>
+      </ul>
+    </div>
+    <div class="golden"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg><p class="gt"><strong>Flash flooding arrives fast.</strong> Never enter floodwater on foot or in a vehicle, even if it looks shallow.</p></div>
+    <p class="callhelp"><strong>Who to call:</strong> SES <a href="tel:132500">132 500</a> for storm and flood help, or <a href="tel:000">000</a> if life is in danger.<br><strong>Watch:</strong> BOM Weather app (Severe Weather Warnings) and your state emergency app.</p>
+  </div>
+
+  <!-- FLOODING -->
+  <div class="panel" id="p-flooding" role="tabpanel" aria-labelledby="tab-flooding">
+    <h3 class="hz-title">Flooding</h3>
+    <p class="hz-intro">Flooding is the hazard most likely to force you to leave home. The warning level tells you how far along it is, so act early, not at the last moment. Leaving early is always safer than leaving late.</p>
+    <div class="block">
+      <h3><span class="pill advice">Advice</span>Get ready</h3>
+      <ul class="acts">
+        <li>Move your car and valuables to higher ground.</li>
+        <li>Pack a bag with essentials, medication and important documents.</li>
+        <li>Know your evacuation route out of the area.</li>
+      </ul>
+    </div>
+    <div class="block">
+      <h3><span class="pill watch">Watch &amp; Act</span>Prepare to leave</h3>
+      <ul class="acts">
+        <li>Get ready to leave now. Do not wait for the water to rise.</li>
+        <li>Follow your route out while roads are still open.</li>
+      </ul>
+    </div>
+    <div class="block">
+      <h3><span class="pill emerg">Emergency Warning</span>Act immediately</h3>
+      <ul class="acts">
+        <li>Evacuate now, or do exactly what the warning instructs.</li>
+        <li>If it is too late to leave safely, move to the highest point you can reach and call for help.</li>
+      </ul>
+    </div>
+    <div class="golden"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg><p class="gt"><strong>If it's flooded, forget it.</strong> Never drive, walk or ride through floodwater. Most flood deaths happen in water people thought was safe.</p></div>
+    <p class="callhelp"><strong>Who to call:</strong> SES <a href="tel:132500">132 500</a> for flood and storm help, or <a href="tel:000">000</a> if life is in danger. Do not return home until authorities say it is safe.<br><strong>Watch:</strong> your state emergency app (warnings and evacuation orders) and BOM flood warnings.</p>
+  </div>
+
+  <!-- CYCLONE -->
+  <div class="panel" id="p-cyclone" role="tabpanel" aria-labelledby="tab-cyclone">
+    <h3 class="hz-title">Cyclone</h3>
+    <p class="hz-intro">Tropical cyclones affect northern Australia, with destructive winds, storm surge and flooding. The Bureau issues a Cyclone Watch around 48 hours out and a Cyclone Warning around 24 hours out, so use that lead time.</p>
+    <div class="block">
+      <h3><span class="pill advice">Cyclone Watch</span>Prepare and be ready to go</h3>
+      <ul class="acts">
+        <li>Prepare your emergency kit. Secure or bring in loose items.</li>
+        <li>Know your evacuation route and nearest shelter. Fuel the car.</li>
+        <li>If an evacuation order is issued, leave without delay.</li>
+      </ul>
+    </div>
+    <div class="block">
+      <h3><span class="pill watch">Cyclone Warning</span>Shelter</h3>
+      <ul class="acts">
+        <li>Shelter in the strongest, smallest room, away from windows. Stay inside.</li>
+        <li>If the wind suddenly drops, stay put. You may be in the calm eye, and the wind will return suddenly from the opposite direction.</li>
+      </ul>
+    </div>
+    <div class="block">
+      <h3><span class="pill emerg">After</span>Stay cautious</h3>
+      <ul class="acts">
+        <li>Watch for flooding and fallen power lines. Do not go sightseeing.</li>
+        <li>Wait for the official all-clear before moving around.</li>
+      </ul>
+    </div>
+    <div class="golden"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg><p class="gt"><strong>If authorities issue an evacuation order, leave immediately.</strong> Storm surge is the biggest killer, and the window to leave closes fast.</p></div>
+    <p class="callhelp"><strong>Who to call:</strong> <a href="tel:000">000</a> if life is in danger, or SES <a href="tel:132500">132 500</a> for help.<br><strong>Watch:</strong> BOM tropical cyclone warnings and your state emergency app.</p>
+  </div>
+</div></section>
+
+<style>
+.watchintro{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin-bottom:6px}
+.watchgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+@media(max-width:680px){.watchgrid{grid-template-columns:1fr}}
+.wcard{border:1px solid var(--hairline);border-radius:12px;padding:16px 18px;background:var(--surface);box-shadow:var(--shadow)}
+.wcard h3{font-size:17px;margin-bottom:6px}
+.wcard p{font-size:14.5px;color:var(--muted);margin:0 0 8px}
+.wcard p:last-child{margin-bottom:0}
+.states{font-size:14px;color:var(--ink);opacity:.9;line-height:1.7}
+.states b{font-weight:700}
+</style>
+<section id="watch"><div class="wrap">
+  <div class="kicker">Start here</div>
+  <h2>Set up your alerts</h2>
+  <p class="sub">This is the one task that makes everything above work. The apps are your alarm system. Set them up once and they notify you of hazards near you, for free. Put a <em>watch zone</em> on your home address.</p>
+  <div class="watchgrid">
+    <div class="wcard">
+      <h3>BOM Weather app</h3>
+      <p>Set your home location and turn on warning notifications. Covers every weather warning plus the heatwave forecast map.</p>
+      <p><a href="https://www.bom.gov.au/app/" target="_blank" rel="noopener">bom.gov.au/app</a></p>
+    </div>
+    <div class="wcard">
+      <h3>Emergency+ app</h3>
+      <p>Lets you call 000 and give your exact location using what3words, which matters if you are not sure where you are.</p>
+      <p><a href="https://www.triplezero.gov.au/triple-zero/smartphone-applications" target="_blank" rel="noopener">triplezero.gov.au</a></p>
+    </div>
+    <div class="wcard">
+      <h3>Your state emergency app</h3>
+      <p class="states">
+        <b>NSW / ACT</b> — Hazards Near Me<br>
+        <b>VIC</b> — VicEmergency<br>
+        <b>QLD</b> — your council disaster dashboard, plus disaster.qld.gov.au<br>
+        <b>WA</b> — Emergency WA<br>
+        <b>SA</b> — Alert SA<br>
+        <b>TAS</b> — TasALERT<br>
+        <b>NT</b> — NT Public Safety App
+      </p>
+    </div>
+    <div class="wcard">
+      <h3>ABC Emergency</h3>
+      <p>The official national emergency broadcaster. ABC local radio keeps working when the power or mobile data is down, so know your local frequency.</p>
+      <p><a href="https://www.abc.net.au/emergency" target="_blank" rel="noopener">abc.net.au/emergency</a></p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.affected{background:var(--surface);border:1px solid var(--hairline);border-radius:14px;padding:22px 22px 8px;box-shadow:var(--shadow)}
+.affected ol{margin:0;padding-left:20px}
+.affected li{font-size:15.5px;margin-bottom:14px}
+.affected li b{font-weight:700}
+</style>
+<section id="affected"><div class="wrap">
+  <div class="kicker">If you're affected</div>
+  <h2>Tell us, so we can cover for you</h2>
+  <p class="sub">This is the step that connects your safety to the team. It mirrors how we triage affected clients, but for you.</p>
+  <div class="affected"><ol>
+    <li><b>Your safety comes first.</b> You are not expected to keep taking bookings during an Emergency Warning. Act on the warning, then worry about work.</li>
+    <li><b>If you're affected, whether you can't work, are evacuating, or are unsafe, tell your manager straight away.</b> That lets the team cover your clients, and it means we know you're okay.</li>
+    <li><b>If a client is caught in a hazard, it is not yours to manage alone.</b> Flag it to the Operations team, who own the response. Relay the official advice and make sure the client has 000 and the Emergency+ app. Do not improvise a rescue.</li>
+  </ol></div>
+</div></section>
+
+<style>
+footer{padding:30px 0 48px;border-top:1px solid var(--hairline)}
+.foot-brand{font-family:var(--display);font-size:17px;color:var(--ink);margin-bottom:4px}
+.foot-note{font-size:12.5px;color:var(--muted);margin-bottom:12px}
+.foot-disc{font-size:12.5px;color:var(--muted);max-width:66ch}
+@media print{
+  .site-header,.emgbar,.toolbar,.mast-cta,details.levels{display:none!important}
+  .panel{display:block!important;break-inside:avoid;border-bottom:1px solid #ccc;margin-bottom:18px;padding-bottom:12px}
+  .hz-title{display:block!important}
+  section{border:none;padding:16px 0}
+  body{font-size:12pt}
+}
+</style>
+<footer><div class="wrap">
+  <p class="foot-brand">Orange Journeys · Sustainability Hub</p>
+  <p class="foot-note">Prepared by the Orange Journeys sustainability team. Internal use only · December 2026 · Reviewed annually.</p>
+  <p class="foot-disc">This guide helps you act on official warnings. It does not replace them, so always follow the instructions issued by emergency services for your location.</p>
+</div></footer>
+
+<script>
+(function(){
+  var ids=["heatwave","bushfire","severe-storm","heavy-rainfall","flooding","cyclone"];
+  var tabs=ids.map(function(id){return document.getElementById("tab-"+id);});
+  var panels=ids.map(function(id){return document.getElementById("p-"+id);});
+  var sec=document.getElementById("hazards");
+  function show(id){
+    if(ids.indexOf(id)<0)id=ids[0];
+    ids.forEach(function(x,i){
+      var on=(x===id);
+      tabs[i].setAttribute("aria-selected",on?"true":"false");
+      tabs[i].tabIndex=on?0:-1;
+      panels[i].classList.toggle("on",on);
+    });
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener("click",function(){
+      if(history.replaceState){history.replaceState(null,"","#"+ids[i]);}else{location.hash=ids[i];}
+      show(ids[i]);
+    });
+    t.addEventListener("keydown",function(e){
+      if(e.key==="ArrowRight"||e.key==="ArrowLeft"){
+        e.preventDefault();
+        var n=(i+(e.key==="ArrowRight"?1:ids.length-1))%ids.length;
+        tabs[n].focus(); show(ids[n]);
+        if(history.replaceState){history.replaceState(null,"","#"+ids[n]);}
+      }
+    });
+  });
+  window.addEventListener("hashchange",function(){if(!sec.classList.contains("showall"))show((location.hash||"").replace("#",""));});
+  show((location.hash||"").replace("#",""));
+
+  var toggle=document.getElementById("toggleAll");
+  toggle.addEventListener("click",function(){
+    var on=sec.classList.toggle("showall");
+    toggle.setAttribute("aria-pressed",on?"true":"false");
+    toggle.textContent=on?"Show tabs":"Show all";
+    if(!on)show((location.hash||"").replace("#",""));
+  });
+  document.getElementById("printBtn").addEventListener("click",function(){
+    sec.classList.add("showall");
+    try{window.print();}catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
