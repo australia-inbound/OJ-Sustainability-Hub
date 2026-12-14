@@ -109,6 +109,38 @@ a{color:var(--accent);text-underline-offset:2px}
 </div></header>
 
 <style>
+.season{background:var(--surface)}
+.season-tag{display:inline-block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:10px}
+.season h2{font-size:clamp(23px,4vw,30px);margin-bottom:6px}
+.season .sub{color:var(--muted);max-width:60ch;margin-bottom:22px}
+.season-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:24px;align-items:start}
+@media(max-width:720px){.season-grid{grid-template-columns:1fr}}
+.video-frame{position:relative;width:100%;padding-bottom:56.25%;height:0;border-radius:12px;overflow:hidden;border:1px solid var(--hairline);background:#000}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.season-aside h3{font-size:18px;margin-bottom:8px}
+.season-aside p{font-size:14.5px;color:var(--muted);margin-bottom:16px}
+.season-btn{display:inline-flex;align-items:center;gap:8px;font-size:14.5px;font-weight:600;color:#fff;background:var(--accent);border-radius:10px;padding:11px 18px;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}
+.season-btn:hover{transform:translateY(-1px);box-shadow:var(--shadow)}
+.season-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media print{#season{display:none!important}}
+</style>
+<section id="season" class="season"><div class="wrap">
+  <span class="season-tag">In season now · Summer 2026&#8211;27</span>
+  <h2>Bushfire season is here</h2>
+  <p class="sub">Watch the short guide, then take ten minutes to set up your alerts. Do it before you need them, not during a fire.</p>
+  <div class="season-grid">
+    <div class="video-frame">
+      <iframe src="https://www.youtube.com/embed/1Q_bOBb66yI?rel=0&amp;modestbranding=1" title="Fire Season: Staying Safe at Home" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </div>
+    <div class="season-aside">
+      <h3>Staying safe at home</h3>
+      <p>A short guide to setting up your alerts and knowing when to act, wherever you work from. Print it, or keep it on your phone.</p>
+      <a class="season-btn" href="fire-season-setup-guide.pdf" target="_blank" rel="noopener">Download the setup guide (PDF) &#8594;</a>
+    </div>
+  </div>
+</div></section>
+
+<style>
 section{padding:32px 0;border-bottom:1px solid var(--hairline)}
 .kicker{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:10px}
 section h2{font-size:clamp(23px,4vw,30px);margin-bottom:6px}
