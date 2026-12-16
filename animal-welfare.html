@@ -2,269 +2,382 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Animal Welfare Position — Orange Journeys</title>
-<link rel="icon" type="image/png" href="favicon.png">
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Animal welfare | Orange Journeys</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#1A1510;--paper:#FBF9F6;--muted:#8A7D70;--hair:#E7E0D8;--accent:#E8631A;--alert:#B23A2E;}
+/* OJ Sustainability Hub : Animal welfare. Warm paper, terracotta, big editorial numerals. */
+:root{
+  --ink:#1A1510; --paper:#FBF9F6; --surface:#FFFFFF; --muted:#8A7D70;
+  --hair:#E7E0D8; --accent:#E8631A; --alert:#B23A2E;
+  --display:"Fraunces",Georgia,"Times New Roman",serif;
+  --body:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
 *{box-sizing:border-box;margin:0;padding:0;}
 html{scroll-behavior:smooth;}
-body{font-family:'DM Sans',sans-serif;background:var(--paper);color:var(--ink);font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased;}
-.bar{height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 28px;border-bottom:1px solid var(--hair);position:sticky;top:0;background:rgba(251,249,246,0.85);backdrop-filter:blur(10px);z-index:50;}
-.bar a{text-decoration:none;color:var(--ink);}
-.brand{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:600;letter-spacing:-0.01em;}
-.brand .mark{width:22px;height:22px;border-radius:5px;background:var(--accent);color:#fff;font-family:'DM Serif Display',serif;font-size:13px;display:flex;align-items:center;justify-content:center;}
-.bar .back{font-size:12.5px;color:var(--muted);transition:color .15s;}
-.bar .back:hover{color:var(--ink);}
-.head{max-width:760px;margin:0 auto;padding:54px 28px 32px;}
-.plate{position:relative;height:300px;overflow:hidden;display:flex;align-items:flex-end;}
-.plate img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%;}
-.plate::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,16,12,0.9) 0%,rgba(20,16,12,0.55) 30%,rgba(20,16,12,0.08) 62%,rgba(20,16,12,0.28) 100%);}
-.plate-inner{position:relative;z-index:1;width:100%;max-width:760px;margin:0 auto;padding:0 28px 30px;}
-.plate-inner .kicker{color:rgba(255,255,255,0.85);margin-bottom:12px;}
-.plate-inner .title{color:#fff;text-shadow:0 2px 24px rgba(20,16,12,0.6);}
-.kicker{font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);margin-bottom:14px;}
-.title{font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(32px,5vw,46px);line-height:1.05;letter-spacing:-0.01em;}
-.deck{margin-top:16px;font-size:17px;color:var(--muted);max-width:620px;line-height:1.55;}
-.shell{max-width:760px;margin:0 auto;padding:0 28px;}
-section{padding:40px 0;border-top:1px solid var(--hair);}
-.s-head{display:flex;align-items:baseline;gap:14px;margin-bottom:22px;}
-.s-num{font-size:12px;color:var(--accent);font-weight:600;padding-top:3px;}
-.s-title{font-family:'DM Serif Display',serif;font-weight:400;font-size:25px;letter-spacing:-0.01em;}
-.lead{font-size:16px;line-height:1.7;margin-bottom:14px;}
+body{font-family:var(--body);background:var(--paper);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:clip;}
+.wrap{max-width:1040px;margin:0 auto;padding:0 32px;}
+h1,h2,h3{font-family:var(--display);font-weight:500;letter-spacing:-0.015em;line-height:1.08;font-variation-settings:"opsz" 40,"SOFT" 0,"WONK" 0;}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;}}
+
+/* ---- Hub header ---- */
+.site-header{border-bottom:1px solid var(--hair);background:rgba(251,249,246,0.9);backdrop-filter:blur(10px);position:sticky;top:0;z-index:50;}
+.site-header .bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 32px;flex-wrap:wrap;max-width:1200px;margin:0 auto;}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);}
+.oj-badge{width:30px;height:30px;border-radius:8px;background:var(--accent);color:#fff;font-weight:700;font-size:13px;font-family:var(--display);display:flex;align-items:center;justify-content:center;flex:none;}
+.brand-name{font-family:var(--display);font-size:18px;line-height:1.05;display:flex;flex-direction:column;}
+.brand-sub{font-family:var(--body);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:3px;}
+.site-nav{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;}
+.site-nav a{font-size:13.5px;font-weight:600;color:var(--muted);text-decoration:none;transition:color .15s;}
+.site-nav a:hover{color:var(--ink);}
+.site-nav a.current{color:var(--accent);}
+
+/* ---- Hero ---- */
+.hero{position:relative;min-height:72vh;display:flex;align-items:flex-end;overflow:hidden;background:var(--ink);}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 34%;}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,16,12,0.92) 0%,rgba(20,16,12,0.5) 34%,rgba(20,16,12,0.05) 64%,rgba(20,16,12,0.3) 100%);}
+.hero-inner{position:relative;z-index:1;width:100%;max-width:1040px;margin:0 auto;padding:0 32px 54px;}
+.hero-kicker{font-size:12px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:#F6C9A8;margin-bottom:18px;}
+.hero h1{color:#fff;font-size:clamp(46px,9vw,92px);text-shadow:0 2px 40px rgba(20,16,12,0.5);}
+
+/* ---- Intro band ---- */
+.intro{border-bottom:1px solid var(--hair);}
+.intro .wrap{padding-top:44px;padding-bottom:44px;}
+.intro p{font-family:var(--display);font-size:clamp(20px,3vw,27px);line-height:1.4;color:var(--ink);max-width:24ch;}
+.intro p .rest{color:var(--muted);}
+@media(min-width:760px){.intro p{max-width:none;}}
+
+/* ---- Section system with big numerals ---- */
+.sec{padding:64px 0;border-bottom:1px solid var(--hair);}
+.sec-grid{display:grid;grid-template-columns:120px 1fr;gap:28px;}
+@media(max-width:720px){.sec-grid{grid-template-columns:1fr;gap:8px;}}
+.sec-num{font-family:var(--display);font-size:64px;line-height:0.8;color:var(--accent);opacity:0.9;}
+@media(max-width:720px){.sec-num{font-size:40px;}}
+.sec-title{font-size:clamp(28px,4vw,38px);margin-bottom:26px;}
+.sec-body{max-width:68ch;}
+.lead{font-size:17px;line-height:1.7;margin-bottom:16px;color:var(--ink);}
 .lead strong{font-weight:600;}
-.principle{padding:14px 0;border-top:1px solid var(--hair);display:flex;gap:14px;}
-.principle:first-of-type{border-top:none;}
-.principle .pmark{color:var(--accent);font-weight:600;font-size:15px;}
-.principle .ptext{font-size:14.5px;line-height:1.6;}
-/* script block — the signature element */
-.script{background:#fff;border:1px solid var(--hair);border-radius:12px;padding:26px 28px;margin:8px 0 4px;}
-.script-k{font-size:10.5px;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
-.script-body{font-family:'DM Serif Display',serif;font-style:italic;font-size:18.5px;line-height:1.6;color:var(--ink);}
-.script-note{margin-top:16px;padding-top:14px;border-top:1px solid var(--hair);font-size:13px;color:var(--muted);line-height:1.55;}
-.why-row{padding:15px 0;border-top:1px solid var(--hair);}
-.why-row:first-of-type{border-top:none;}
-.why-k{font-size:14.5px;font-weight:600;margin-bottom:4px;}
-.why-v{font-size:14px;color:var(--muted);line-height:1.6;}
-.note{padding:14px 0 14px 18px;border-left:2px solid var(--accent);margin:18px 0 4px;}
-.note-k{font-size:10.5px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;color:var(--accent);margin-bottom:5px;}
-.note-v{font-size:14px;line-height:1.6;}
-.legal-tag{display:inline-block;font-size:12px;border:1px solid var(--hair);border-radius:6px;padding:3px 9px;background:#fff;margin:3px 4px 3px 0;}
-.dl-row{display:flex;align-items:center;gap:18px;margin-top:6px;padding:20px 24px;background:#fff;border:1px solid var(--hair);border-radius:12px;text-decoration:none;color:var(--ink);transition:border-color .15s ease,box-shadow .15s ease,transform .15s ease;}
-.dl-row:hover{border-color:var(--accent);box-shadow:0 6px 24px rgba(20,16,12,0.06);transform:translateY(-1px);}
-.dl-main{flex:1;min-width:0;}
-.dl-name{display:block;font-size:16px;font-weight:600;letter-spacing:-0.01em;margin-bottom:5px;}
-.dl-desc{display:block;font-size:13.5px;line-height:1.55;color:var(--muted);}
-.dl-cta{flex:none;font-size:13px;font-weight:500;color:var(--muted);white-space:nowrap;transition:color .15s ease;}
-.dl-row:hover .dl-cta{color:var(--accent);}
-@media(max-width:640px){.dl-row{flex-direction:column;align-items:flex-start;gap:12px;}.dl-cta{align-self:flex-start;}}
-/* more-experiences activity rows */
-.act{padding:24px 0;border-top:1px solid var(--hair);}
-.act:first-of-type{border-top:none;padding-top:4px;}
-.act-top{display:flex;align-items:baseline;gap:12px;margin-bottom:10px;flex-wrap:wrap;}
-.act-name{font-size:18px;font-weight:600;letter-spacing:-0.01em;line-height:1.3;}
-.pill{font-size:10.5px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;padding:3px 9px;border-radius:5px;border:1px solid;white-space:nowrap;}
-.pill.no{color:var(--alert);border-color:var(--alert);}
-.pill.care{color:var(--accent);border-color:var(--accent);}
-.act-why{font-size:14.5px;line-height:1.6;color:var(--muted);margin-bottom:12px;}
-.act-advise{padding:13px 0 0 16px;border-left:2px solid var(--accent);}
-.act-advise .al-k{font-size:10.5px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;color:var(--accent);margin-bottom:5px;}
-.act-advise .al-v{font-size:14px;line-height:1.6;color:var(--ink);}
+
+/* principles grid */
+.principles{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--hair);border:1px solid var(--hair);border-radius:14px;overflow:hidden;margin-top:30px;}
+@media(max-width:640px){.principles{grid-template-columns:1fr;}}
+.principle{background:var(--paper);padding:26px 24px;display:flex;flex-direction:column;gap:14px;}
+.principle svg{width:30px;height:30px;color:var(--accent);flex:none;}
+.principle .ptext{font-size:15px;line-height:1.6;}
+
+/* script centerpiece */
+.script{position:relative;background:var(--surface);border:1px solid var(--hair);border-radius:16px;padding:40px 40px 32px;margin:30px 0 8px;box-shadow:0 1px 2px rgba(26,21,16,.04),0 18px 48px rgba(26,21,16,.06);}
+.script::before{content:"\201C";position:absolute;top:14px;left:26px;font-family:var(--display);font-size:90px;line-height:1;color:var(--accent);opacity:0.16;}
+.script-k{position:relative;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:18px;}
+.script-body{position:relative;font-family:var(--display);font-style:italic;font-size:clamp(19px,2.4vw,23px);line-height:1.55;color:var(--ink);}
+.script-note{position:relative;margin-top:22px;padding-top:18px;border-top:1px solid var(--hair);font-size:13.5px;color:var(--muted);line-height:1.6;}
+
+/* note callout */
+.note{margin:26px 0 4px;padding:18px 22px;background:var(--surface);border:1px solid var(--hair);border-left:3px solid var(--accent);border-radius:12px;}
+.note-k{font-size:11px;letter-spacing:0.1em;text-transform:uppercase;font-weight:700;color:var(--accent);margin-bottom:7px;}
+.note-v{font-size:14.5px;line-height:1.65;}
+
+/* full-bleed image band (big-picture rhythm) */
+.band{position:relative;left:50%;right:50%;width:100vw;margin-left:-50vw;margin-right:-50vw;height:min(62vh,540px);overflow:hidden;}
+.band>img{width:100%;height:100%;object-fit:cover;display:block;}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,16,12,.72),rgba(20,16,12,0) 58%);}
+.band-cap{position:absolute;left:0;right:0;bottom:0;z-index:1;padding-bottom:40px;}
+.band-cap .k{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#F6C9A8;margin-bottom:10px;}
+.band-cap h2{color:#fff;font-size:clamp(26px,4.4vw,46px);max-width:17ch;text-shadow:0 2px 30px rgba(20,16,12,.45);}
+
+/* evidence rows (03) */
+.ev{margin-top:26px;border-top:1px solid var(--hair);}
+.ev-row{padding:20px 0;border-bottom:1px solid var(--hair);}
+.ev-k{font-size:16px;font-weight:600;letter-spacing:-0.01em;margin-bottom:5px;}
+.ev-v{font-size:14.5px;color:var(--muted);line-height:1.65;}
+.ev-v strong{color:var(--ink);font-weight:600;}
+
+/* legal tags (04) */
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0;}
+.tag{font-size:13px;border:1px solid var(--hair);border-radius:9px;padding:8px 13px;background:var(--surface);}
+.tag b{font-weight:600;margin-right:5px;}
+.legal-note{font-size:14.5px;color:var(--muted);line-height:1.7;}
+
+/* activity cards (05) */
+.acts{margin-top:28px;display:flex;flex-direction:column;gap:22px;}
+.act{background:var(--surface);border:1px solid var(--hair);border-radius:16px;padding:26px 26px 24px;box-shadow:0 1px 2px rgba(26,21,16,.04),0 12px 32px rgba(26,21,16,.05);}
+.act-top{display:flex;align-items:center;gap:12px;margin-bottom:12px;flex-wrap:wrap;}
+.act-name{font-family:var(--display);font-size:22px;letter-spacing:-0.01em;line-height:1.15;flex:1;min-width:200px;}
+.pill{font-size:10.5px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:4px 10px;border-radius:6px;border:1px solid;white-space:nowrap;}
+.pill.no{color:var(--alert);border-color:var(--alert);background:rgba(178,58,46,.05);}
+.pill.care{color:var(--accent);border-color:var(--accent);background:rgba(232,99,26,.05);}
+.act-why{font-size:14.5px;line-height:1.65;color:var(--muted);margin-bottom:16px;}
+.act-advise{padding:15px 18px;background:var(--paper);border-left:3px solid var(--accent);border-radius:10px;margin-bottom:14px;}
+.act-advise .al-k{font-size:10.5px;letter-spacing:0.1em;text-transform:uppercase;font-weight:700;color:var(--accent);margin-bottom:6px;}
+.act-advise .al-v{font-size:14px;line-height:1.65;color:var(--ink);}
 .act-advise .al-v em{font-style:italic;color:var(--muted);}
-.act-script{margin-top:14px;background:#fff;border:1px solid var(--hair);border-radius:10px;padding:18px 20px;}
+.act-script{background:var(--paper);border:1px solid var(--hair);border-radius:10px;padding:18px 20px;}
 .act-script .as-k{font-size:10.5px;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;}
-.act-script .as-body{font-family:'DM Serif Display',serif;font-style:italic;font-size:16px;line-height:1.6;color:var(--ink);}
-footer{border-top:1px solid var(--hair);margin-top:30px;}
-.foot-inner{max-width:760px;margin:0 auto;padding:26px 28px 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;}
-.foot-src{font-size:11.5px;color:var(--muted);line-height:1.6;max-width:540px;}
-.foot-meta{font-size:11.5px;color:var(--muted);white-space:nowrap;}
-@media(max-width:640px){.script-body{font-size:16.5px;}.plate{height:230px;}}
+.act-script .as-body{font-family:var(--display);font-style:italic;font-size:16.5px;line-height:1.6;color:var(--ink);}
+
+footer{padding:40px 0 56px;}
+.foot-brand{font-family:var(--display);font-size:17px;color:var(--ink);margin-bottom:5px;}
+.foot-note{font-size:12.5px;color:var(--muted);}
+.foot-src{font-size:12px;color:var(--muted);line-height:1.6;margin-top:14px;max-width:72ch;}
 </style>
 </head>
 <body>
-<div class="bar">
-  <a href="index.html" class="brand"><span class="mark">OJ</span>Orange Journeys</a>
-  <a href="index.html" class="back">← Sustainability Hub</a>
-</div>
 
-<div class="plate">
-  <img src="animalwelfare.jpg" alt="A wild koala climbing a eucalyptus branch in bushland">
-  <div class="plate-inner">
-    <div class="kicker">Staff Position &amp; Scripts</div>
-    <h1 class="title">Animal welfare</h1>
+<header class="site-header"><div class="bar">
+  <a class="brand" href="index.html">
+    <span class="oj-badge">OJ</span>
+    <span class="brand-name">Orange Journeys<span class="brand-sub">Sustainability Hub</span></span>
+  </a>
+  <nav class="site-nav" aria-label="Hub navigation">
+    <a href="index.html#destinations">Destinations</a>
+    <a class="current" aria-current="page" href="animal-welfare.html">Animal welfare</a>
+    <a href="hazards/">Climate Safety</a>
+    <a href="index.html#how-to-use">How to use</a>
+  </nav>
+</div></header>
+
+<section class="hero">
+  <img src="animalwelfare.jpg" alt="A wild koala resting in a eucalyptus tree in bushland">
+  <div class="hero-inner">
+    <div class="hero-kicker">Staff Position &amp; Scripts</div>
+    <h1>Animal welfare</h1>
   </div>
-</div>
+</section>
 
-<div class="head" style="padding-top:30px;padding-bottom:0;">
-  <p class="deck">Where Orange Journeys stands on wildlife experiences — and exactly what to say when a client asks for one we won't book, or books a sensitive one independently.</p>
-</div>
+<div class="intro"><div class="wrap">
+  <p>Where Orange Journeys stands on wildlife experiences. <span class="rest">What to say when a client asks for one we won't book, or books a sensitive one independently.</span></p>
+</div></div>
 
-<div class="shell">
+<main class="wrap">
 
-  <section style="border-top:none;">
-    <div class="s-head"><span class="s-num">01</span><h2 class="s-title">Our position</h2></div>
-    <p class="lead">Orange Journeys does not arrange experiences that compromise animal welfare. As a destination management company, we choose not to package or book wildlife activities that cause animals stress, harm, or disruption to their natural behaviour — even where they remain legal and popular.</p>
-    <p class="lead">This protects the animals, reflects the expectations of a growing share of travellers, and supports Australia's reputation as a responsible wildlife destination. The principles below guide every wildlife booking decision.</p>
-    <div style="margin-top:18px;">
-      <div class="principle"><span class="pmark">01</span><span class="ptext">We do not facilitate the holding, handling or restraining of native wildlife for photos or entertainment.</span></div>
-      <div class="principle"><span class="pmark">02</span><span class="ptext">We prioritise experiences that observe animals in the wild, or in accredited sanctuaries that meet recognised welfare standards.</span></div>
-      <div class="principle"><span class="pmark">03</span><span class="ptext">We give clients an honest, science-based reason whenever we decline — never a vague refusal.</span></div>
-      <div class="principle"><span class="pmark">04</span><span class="ptext">We favour operators certified by Ecotourism Australia and those with genuine conservation outcomes.</span></div>
-    </div>
-  </section>
-
-  <section>
-    <div class="s-head"><span class="s-num">02</span><h2 class="s-title">Koala holding</h2></div>
-    <p class="lead"><strong>Orange Journeys does not book koala-holding experiences.</strong> Holding causes koalas measurable stress, several states prohibit it, and the practice runs counter to our welfare commitment. Use the script below when a client requests it.</p>
-
-    <div class="script">
-      <div class="script-k">Suggested message to the client</div>
-      <div class="script-body">"Thank you for asking. As part of our commitment to responsible travel, Orange Journeys doesn't arrange koala-holding experiences — holding causes these animals real stress, and it's actually prohibited in several Australian states. What we'd love to do instead is arrange a visit where you can see koalas up close in a natural setting, often with a keeper talk. It's a more memorable experience, and a kinder one for the koala."</div>
-      <div class="script-note">Warm, confident, and offers a better alternative rather than only saying no. Adapt the wording to your own voice — the key is to decline clearly, give the genuine reason, and redirect to a responsible option.</div>
-    </div>
-
-    <div class="note">
-      <div class="note-k">If the client still wants to book it themselves</div>
-      <div class="note-v">If a client chooses to arrange a koala-holding experience independently, that is their decision to make. Orange Journeys simply does not package, book or facilitate it on their behalf. Stay warm and non-judgemental — our role is to hold our standard, not to police the client's own choices.</div>
-    </div>
-  </section>
-
-  <section>
-    <div class="s-head"><span class="s-num">03</span><h2 class="s-title">Why — the evidence to stand on</h2></div>
-    <p class="lead">If a client asks why, these are the genuine, defensible reasons. They are drawn from welfare science and Australian law — not vague claims a client could challenge.</p>
-    <div class="why-row"><div class="why-k">Koalas are solitary and sleep up to 20 hours a day</div><div class="why-v">They are adapted to minimal interaction, even with other koalas. Being held forces close contact that disrupts their feeding, rest and breeding patterns — all critical to survival.</div></div>
-    <div class="why-row"><div class="why-k">Handling causes measurable stress</div><div class="why-v">Koalas show signs of distress when removed from their branches and handled in noisy, unnatural settings. A Griffith University study even found koalas accustomed to being held showed stress when visits stopped during COVID lockdowns — evidence the interaction itself shapes their wellbeing.</div></div>
-    <div class="why-row"><div class="why-k">They are wild animals with sharp claws and teeth</div><div class="why-v">Despite their appearance, koalas can become agitated and scratch or bite when they feel threatened — a risk to the client as well as the animal.</div></div>
-    <div class="why-row"><div class="why-k">Disease can transmit both ways</div><div class="why-v">Koalas can carry Chlamydia and Koala Retrovirus, and humans can transmit illnesses to koalas — an added welfare risk to an already vulnerable species.</div></div>
-    <div class="why-row"><div class="why-k">The species is endangered</div><div class="why-v">In February 2022, koala populations in Queensland, NSW and the ACT were uplisted from vulnerable to <strong>endangered</strong> under the EPBC Act 1999. Queensland's wild koala numbers roughly halved between 2000 and 2020.</div></div>
-  </section>
-
-  <section>
-    <div class="s-head"><span class="s-num">04</span><h2 class="s-title">The legal picture</h2></div>
-    <p class="lead">Where holding stands by state — useful context, though our position applies regardless of local law.</p>
-    <div style="margin:8px 0 16px;">
-      <span class="legal-tag">NSW — banned since 1997</span>
-      <span class="legal-tag">Victoria — banned</span>
-      <span class="legal-tag">Queensland — permitted, strict rules</span>
-      <span class="legal-tag">SA &amp; WA — permitted, strict rules</span>
-    </div>
-    <p class="lead" style="font-size:14.5px;color:var(--muted);">Where it remains legal, Queensland's rules cap interaction at 30 minutes per day, require mandatory rest days, and prohibit handling females with joeys. The clear national trend is away from the practice — Lone Pine Koala Sanctuary, long the most famous koala-holding venue, ended public holding on 1 July 2024.</p>
-    <div class="note">
-      <div class="note-k">A useful reference</div>
-      <div class="note-v">One of our own Kangaroo Island suppliers, Exceptional Kangaroo Island, publicly advocates against koala holding and explains why to its trade partners. It's a helpful example of a respected operator taking the same position we do.</div>
-    </div>
-  </section>
-
-  <section>
-    <div class="s-head"><span class="s-num">05</span><h2 class="s-title">More experiences clients ask about</h2></div>
-    <p class="lead">Koala holding is the most common request, but it isn't the only one. Below are other popular wildlife experiences, each marked either <strong>Won't book</strong> — we decline and redirect, as with koala holding — or <strong>Book with care</strong>, where the experience can be responsible if the client is briefed properly. The same principle applies throughout: we hold our standard and give an honest reason, never a vague no.</p>
-
-    <div style="margin-top:20px;">
-
-      <div class="act">
-        <div class="act-top">
-          <span class="act-name">Crocodile cage attractions</span>
-          <span class="pill no">Won't book</span>
-        </div>
-        <div class="act-why">The "cage" submersion beside a captive saltwater crocodile uses a wild animal confined for life as a thrill prop. The crocodile cannot express any natural behaviour, and the encounter exists purely for the adrenaline shot.</div>
-        <div class="act-advise">
-          <div class="al-k">What to advise instead</div>
-          <div class="al-v">Steer clients toward seeing crocodiles in the wild, where the animal is free and the sighting is real — a guided river or wetland cruise delivers close, safe wild crocodile viewing from a boat. Frame it as the better story: a wild croc in its own river, not one in a tank.</div>
-        </div>
-        <div class="act-script">
-          <div class="as-k">Suggested message to decline</div>
-          <div class="as-body">"Thanks for asking about that one. As part of our sustainability policy and our commitment to animal welfare, Orange Journeys doesn't book the cage-style croc attractions — it's a wild animal kept in a tank purely for the photo. What I'd recommend instead is a guided river or wetland cruise where you'll see saltwater crocs in the wild, in their own habitat. It's safer, it's a genuine sighting, and honestly it's the better story to bring home."</div>
+  <section class="sec">
+    <div class="sec-grid">
+      <div class="sec-num">01</div>
+      <div class="sec-body">
+        <h2 class="sec-title">Our position</h2>
+        <p class="lead">Orange Journeys does not arrange experiences that compromise animal welfare. As a destination management company, we choose not to package or book wildlife activities that cause animals stress, harm, or disruption to their natural behaviour, even where they remain legal and popular.</p>
+        <p class="lead">This protects the animals, reflects the expectations of a growing share of travellers, and supports Australia's reputation as a responsible wildlife destination. The principles below guide every wildlife booking decision.</p>
+        <div class="principles">
+          <div class="principle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><line x1="5.64" y1="5.64" x2="18.36" y2="18.36"/></svg>
+            <span class="ptext">We do not facilitate the holding, handling or restraining of native wildlife for photos or entertainment.</span>
+          </div>
+          <div class="principle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="ptext">We prioritise experiences that observe animals in the wild, or in accredited sanctuaries that meet recognised welfare standards.</span>
+          </div>
+          <div class="principle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/></svg>
+            <span class="ptext">We give clients an honest, science-based reason whenever we decline, never a vague refusal.</span>
+          </div>
+          <div class="principle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.21 13.89 7 22l5-3 5 3-1.21-8.12"/></svg>
+            <span class="ptext">We favour operators certified by Ecotourism Australia and those with genuine conservation outcomes.</span>
+          </div>
         </div>
       </div>
-
-      <div class="act">
-        <div class="act-top">
-          <span class="act-name">Captive dolphin swims</span>
-          <span class="pill no">Won't book</span>
-        </div>
-        <div class="act-why">Dolphins in captivity are confined to a tiny fraction of their natural range, and swim-with programs involve handling and performance that welfare science consistently links to chronic stress. Their intelligence and social range make captivity particularly damaging.</div>
-        <div class="act-advise">
-          <div class="al-k">What to advise instead</div>
-          <div class="al-v">Recommend a wild dolphin experience where the animals are free to come and go — boat-based wild dolphin watching, or a reputable wild-swim operator where dolphins approach the vessel on their own terms and are never fed or touched.</div>
-        </div>
-        <div class="act-script">
-          <div class="as-k">Suggested message to decline</div>
-          <div class="as-body">"I'd love to sort a dolphin experience for you, though under our animal welfare commitment we don't book the captive swim-with programs — dolphins range huge distances in the wild, and confinement causes them real stress. The alternative I'd point you to is a wild dolphin trip, where the dolphins choose to come to the boat and aren't fed or handled. You see them behaving naturally, which is the part most people remember."</div>
-        </div>
-      </div>
-
-      <div class="act">
-        <div class="act-top">
-          <span class="act-name">Quokka selfies</span>
-          <span class="pill care">Book with care</span>
-        </div>
-        <div class="act-why">The quokka is a vulnerable species. On Rottnest the animals are habituated to people, so a respectful photo is genuinely fine — but touching can transmit disease and has been linked to mothers abandoning their young, and human food is harmful to them. Feeding or handling carries on-the-spot fines under the Rottnest Island Regulations, with heavier penalties under Western Australia's Animal Welfare Act.</div>
-        <div class="act-advise">
-          <div class="al-k">What to advise if the client books it</div>
-          <div class="al-v">Advise the client to crouch down to the quokka's level and let it approach on its own, keep the phone close rather than chasing for the shot, and never touch or feed it. <em>A respectful selfie from ground level gets the photo without the risk — feeding and handling are finable on Rottnest.</em></div>
-        </div>
-        <div class="act-script">
-          <div class="as-k">Suggested briefing for the client</div>
-          <div class="as-body">"Quokkas are lovely and a photo is absolutely fine — just a few things we ask, in line with our animal welfare commitment, to keep them safe and keep you on the right side of the rules. Crouch down to their level and let them wander over to you rather than chasing the shot, keep your phone close, and don't touch or feed them. Feeding actually carries a fine on Rottnest, and human food makes them unwell — but a calm selfie from ground level gets you the photo every time."</div>
-        </div>
-      </div>
-
-      <div class="act">
-        <div class="act-top">
-          <span class="act-name">Kangaroo &amp; wallaby feeding</span>
-          <span class="pill care">Book with care</span>
-        </div>
-        <div class="act-why">At a reputable free-range sanctuary using its own approved feed, this is a low-impact and genuinely lovely encounter. The harm comes from the wrong context — feeding human or pet food, feeding wild roadside animals (which draws them toward traffic), or crowded venues where animals are overfed.</div>
-        <div class="act-advise">
-          <div class="al-k">What to advise if the client books it</div>
-          <div class="al-v">Recommend free-range sanctuaries where the venue supplies its own approved feed and the animals roam freely and can walk away. Advise clients never to feed wild kangaroos roadside or bring their own food, and to let the animal choose whether to interact.</div>
-        </div>
-        <div class="act-script">
-          <div class="as-k">Suggested briefing for the client</div>
-          <div class="as-body">"Feeding kangaroos can be a really nice encounter as long as it's the right setting. In keeping with our sustainability policy, we'd point you to a free-range sanctuary that provides its own approved feed, where the animals are free to wander off whenever they like. The one thing to avoid is feeding wild roadside kangaroos or bringing your own food — it does them more harm than good. Let them come to you and decide if they're interested."</div>
-        </div>
-      </div>
-
-      <div class="act">
-        <div class="act-top">
-          <span class="act-name">Turtle nesting &amp; hatchling viewing</span>
-          <span class="pill care">Book with care</span>
-        </div>
-        <div class="act-why">Nesting turtles and hatchlings are highly sensitive to light and disturbance — artificial light disorients hatchlings away from the sea, and flash or close approach can cause a nesting female to abandon her nest and return to the water. Done badly it is harmful; done through a guided program it is one of the best wildlife experiences in Australia.</div>
-        <div class="act-advise">
-          <div class="al-k">What to advise if the client books it</div>
-          <div class="al-v">Book only guided, ranger-led programs that control group size, lighting and distance. Advise clients: no flash photography, no torches, stay behind the guide, and keep to the rear of the turtle at all times.</div>
-        </div>
-        <div class="act-script">
-          <div class="as-k">Suggested briefing for the client</div>
-          <div class="as-body">"Seeing turtles nest or hatch is one of the best things you can do in Australia — and because their welfare matters to us, the key is doing it on a guided, ranger-led tour rather than wandering a beach yourself. They manage the group size, lighting and distance so the turtles aren't disturbed. On the night: no flash, no torches, stay behind your guide, and keep to the back of the turtle. Get that right and it's unforgettable."</div>
-        </div>
-      </div>
-
     </div>
   </section>
 
-  <section>
-    <div class="s-head"><span class="s-num">06</span><h2 class="s-title">The full exclusion list</h2></div>
-    <p class="lead">The experiences above are the ones clients ask about most. Our full list of exclusions goes wider — covering animal welfare alongside human-rights and cultural-integrity grounds. Keep it to hand when assessing a new product or an unusual client request.</p>
-    <a class="dl-row" href="OJ_Never_Sold_Exclusion_List.pdf" download>
-      <span class="dl-main">
-        <span class="dl-name">Never sold through Orange Journeys</span>
-        <span class="dl-desc">Eight categories we don't offer — poverty tourism, cultural exploitation, touching or feeding wild animals, captive marine mammals, performing wildlife, animal cruelty, and trade of endangered species.</span>
-      </span>
-      <span class="dl-cta">↓ PDF</span>
-    </a>
-  </section>
-
-</div>
-
-<footer>
-  <div class="foot-inner">
-    <div class="foot-src">Sources — EPBC Act 1999 (koala listing, Feb 2022) · NSW, Qld &amp; Vic wildlife legislation · World Animal Protection · International Fund for Animal Welfare · Griffith University · Lone Pine Koala Sanctuary · Rottnest Island Authority &amp; WA Animal Welfare Act 2002 · The Nature Conservancy Australia. Reviewed at least every 12 months.</div>
-    <div class="foot-meta">Orange Journeys · internal use only · June 2026</div>
+  <div class="band">
+    <img src="band-kangaroo.jpg" alt="An eastern grey kangaroo standing alert in open grassland at dusk">
+    <div class="band-cap"><div class="wrap">
+      <div class="k">Our preference</div>
+      <h2>Wild, and at a respectful distance.</h2>
+    </div></div>
   </div>
-</footer>
+
+  <section class="sec">
+    <div class="sec-grid">
+      <div class="sec-num">02</div>
+      <div class="sec-body">
+        <h2 class="sec-title">Koala holding</h2>
+        <p class="lead"><strong>Orange Journeys does not book koala-holding experiences.</strong> Holding causes koalas measurable stress, several states prohibit it, and the practice runs counter to our welfare commitment. Use the script below when a client requests it.</p>
+        <div class="script">
+          <div class="script-k">Suggested message to the client</div>
+          <div class="script-body">"Thank you for asking. As part of our commitment to responsible travel, Orange Journeys doesn't arrange koala-holding experiences. Holding causes these animals real stress, and it's actually prohibited in several Australian states. What we'd love to do instead is arrange a visit where you can see koalas up close in a natural setting, often with a keeper talk. It's a more memorable experience, and a kinder one for the koala."</div>
+          <div class="script-note">Warm, confident, and offers a better alternative rather than only saying no. Adapt the wording to your own voice. The key is to decline clearly, give the genuine reason, and redirect to a responsible option.</div>
+        </div>
+        <div class="note">
+          <div class="note-k">If the client still wants to book it themselves</div>
+          <div class="note-v">If a client chooses to arrange a koala-holding experience independently, that is their decision to make. Orange Journeys simply does not package, book or facilitate it on their behalf. Stay warm and non-judgemental. Our role is to hold our standard, not to police the client's own choices.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-grid">
+      <div class="sec-num">03</div>
+      <div class="sec-body">
+        <h2 class="sec-title">Why, the evidence to stand on</h2>
+        <p class="lead">If a client asks why, these are the genuine, defensible reasons. They are drawn from welfare science and Australian law, not vague claims a client could challenge.</p>
+        <div class="ev">
+          <div class="ev-row">
+            <div class="ev-k">Koalas are solitary and sleep up to 20 hours a day</div>
+            <div class="ev-v">They are adapted to minimal interaction, even with other koalas. Being held forces close contact that disrupts their feeding, rest and breeding patterns, all critical to survival.</div>
+          </div>
+          <div class="ev-row">
+            <div class="ev-k">Handling causes measurable stress</div>
+            <div class="ev-v">Koalas show signs of distress when removed from their branches and handled in noisy, unnatural settings. A Griffith University study even found koalas accustomed to being held showed stress when visits stopped during COVID lockdowns, evidence that the interaction itself shapes their wellbeing.</div>
+          </div>
+          <div class="ev-row">
+            <div class="ev-k">They are wild animals with sharp claws and teeth</div>
+            <div class="ev-v">Despite their appearance, koalas can become agitated and scratch or bite when they feel threatened, a risk to the client as well as the animal.</div>
+          </div>
+          <div class="ev-row">
+            <div class="ev-k">Disease can transmit both ways</div>
+            <div class="ev-v">Koalas can carry Chlamydia and Koala Retrovirus, and humans can transmit illnesses to koalas, an added welfare risk to an already vulnerable species.</div>
+          </div>
+          <div class="ev-row">
+            <div class="ev-k">The species is endangered</div>
+            <div class="ev-v">In February 2022, koala populations in Queensland, NSW and the ACT were uplisted from vulnerable to <strong>endangered</strong> under the EPBC Act 1999. Queensland's wild koala numbers roughly halved between 2000 and 2020.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="band">
+    <img src="band-spinebill.jpg" alt="An eastern spinebill, a small native honeyeater, perched among native shrubs">
+    <div class="band-cap"><div class="wrap">
+      <div class="k">Why it matters</div>
+      <h2>Small species, real stakes.</h2>
+    </div></div>
+  </div>
+
+  <section class="sec">
+    <div class="sec-grid">
+      <div class="sec-num">04</div>
+      <div class="sec-body">
+        <h2 class="sec-title">The legal picture</h2>
+        <p class="lead">Where holding stands by state. Useful context, though our position applies regardless of local law.</p>
+        <div class="tags">
+          <span class="tag"><b>NSW</b> banned since 1997</span>
+          <span class="tag"><b>Victoria</b> banned</span>
+          <span class="tag"><b>Queensland</b> permitted, strict rules</span>
+          <span class="tag"><b>SA &amp; WA</b> permitted, strict rules</span>
+        </div>
+        <p class="legal-note">Where it remains legal, Queensland's rules cap interaction at 30 minutes per day, require mandatory rest days, and prohibit handling females with joeys. The clear national trend is away from the practice. Lone Pine Koala Sanctuary, long the most famous koala-holding venue, ended public holding on 1 July 2024.</p>
+        <div class="note">
+          <div class="note-k">A useful reference</div>
+          <div class="note-v">One of our own Kangaroo Island suppliers, Exceptional Kangaroo Island, publicly advocates against koala holding and explains why to its trade partners. It's a helpful example of a respected operator taking the same position we do.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="band">
+    <img src="band-turtle.jpg" alt="A green sea turtle swimming over a shallow reef, seen from a snorkeller's distance">
+    <div class="band-cap"><div class="wrap">
+      <div class="k">In the water</div>
+      <h2>See them in their world, not ours.</h2>
+    </div></div>
+  </div>
+
+  <section class="sec">
+    <div class="sec-grid">
+      <div class="sec-num">05</div>
+      <div class="sec-body">
+        <h2 class="sec-title">More experiences clients ask about</h2>
+        <p class="lead">Koala holding is the most common request, but it isn't the only one. Below are other popular wildlife experiences, each marked either <strong>Won't book</strong> (we decline and redirect, as with koala holding) or <strong>Book with care</strong>, where the experience can be responsible if the client is briefed properly. The same principle applies throughout: we hold our standard and give an honest reason, never a vague no.</p>
+        <div class="acts">
+
+          <div class="act">
+            <div class="act-top">
+              <span class="act-name">Crocodile cage attractions</span>
+              <span class="pill no">Won't book</span>
+            </div>
+            <div class="act-why">The "cage" submersion beside a captive saltwater crocodile uses a wild animal confined for life as a thrill prop. The crocodile cannot express any natural behaviour, and the encounter exists purely for the adrenaline shot.</div>
+            <div class="act-advise">
+              <div class="al-k">What to advise instead</div>
+              <div class="al-v">Steer clients toward seeing crocodiles in the wild, where the animal is free and the sighting is real. A guided river or wetland cruise delivers close, safe wild crocodile viewing from a boat. Frame it as the better story: a wild croc in its own river, not one in a tank.</div>
+            </div>
+            <div class="act-script">
+              <div class="as-k">Suggested message to decline</div>
+              <div class="as-body">"Thanks for asking about that one. As part of our sustainability policy and our commitment to animal welfare, Orange Journeys doesn't book the cage-style croc attractions. It's a wild animal kept in a tank purely for the photo. What I'd recommend instead is a guided river or wetland cruise where you'll see saltwater crocs in the wild, in their own habitat. It's safer, it's a genuine sighting, and honestly it's the better story to bring home."</div>
+            </div>
+          </div>
+
+          <div class="act">
+            <div class="act-top">
+              <span class="act-name">Captive dolphin swims</span>
+              <span class="pill no">Won't book</span>
+            </div>
+            <div class="act-why">Dolphins in captivity are confined to a tiny fraction of their natural range, and swim-with programs involve handling and performance that welfare science consistently links to chronic stress. Their intelligence and social range make captivity particularly damaging.</div>
+            <div class="act-advise">
+              <div class="al-k">What to advise instead</div>
+              <div class="al-v">Recommend a wild dolphin experience where the animals are free to come and go: boat-based wild dolphin watching, or a reputable wild-swim operator where dolphins approach the vessel on their own terms and are never fed or touched.</div>
+            </div>
+            <div class="act-script">
+              <div class="as-k">Suggested message to decline</div>
+              <div class="as-body">"I'd love to sort a dolphin experience for you, though under our animal welfare commitment we don't book the captive swim-with programs. Dolphins range huge distances in the wild, and confinement causes them real stress. The alternative I'd point you to is a wild dolphin trip, where the dolphins choose to come to the boat and aren't fed or handled. You see them behaving naturally, which is the part most people remember."</div>
+            </div>
+          </div>
+
+          <div class="act">
+            <div class="act-top">
+              <span class="act-name">Quokka selfies</span>
+              <span class="pill care">Book with care</span>
+            </div>
+            <div class="act-why">The quokka is a vulnerable species. On Rottnest the animals are habituated to people, so a respectful photo is genuinely fine, but touching can transmit disease and has been linked to mothers abandoning their young, and human food is harmful to them. Feeding or handling carries on-the-spot fines under the Rottnest Island Regulations, with heavier penalties under Western Australia's Animal Welfare Act.</div>
+            <div class="act-advise">
+              <div class="al-k">What to advise if the client books it</div>
+              <div class="al-v">Advise the client to crouch down to the quokka's level and let it approach on its own, keep the phone close rather than chasing for the shot, and never touch or feed it. <em>A respectful selfie from ground level gets the photo without the risk. Feeding and handling are finable on Rottnest.</em></div>
+            </div>
+            <div class="act-script">
+              <div class="as-k">Suggested briefing for the client</div>
+              <div class="as-body">"Quokkas are lovely and a photo is absolutely fine, just a few things we ask, in line with our animal welfare commitment, to keep them safe and keep you on the right side of the rules. Crouch down to their level and let them wander over to you rather than chasing the shot, keep your phone close, and don't touch or feed them. Feeding actually carries a fine on Rottnest, and human food makes them unwell, but a calm selfie from ground level gets you the photo every time."</div>
+            </div>
+          </div>
+
+          <div class="act">
+            <div class="act-top">
+              <span class="act-name">Kangaroo &amp; wallaby feeding</span>
+              <span class="pill care">Book with care</span>
+            </div>
+            <div class="act-why">At a reputable free-range sanctuary using its own approved feed, this is a low-impact and genuinely lovely encounter. The harm comes from the wrong context: feeding human or pet food, feeding wild roadside animals (which draws them toward traffic), or crowded venues where animals are overfed.</div>
+            <div class="act-advise">
+              <div class="al-k">What to advise if the client books it</div>
+              <div class="al-v">Recommend free-range sanctuaries where the venue supplies its own approved feed and the animals roam freely and can walk away. Advise clients never to feed wild kangaroos roadside or bring their own food, and to let the animal choose whether to interact.</div>
+            </div>
+            <div class="act-script">
+              <div class="as-k">Suggested briefing for the client</div>
+              <div class="as-body">"Feeding kangaroos can be a really nice encounter as long as it's the right setting. In keeping with our sustainability policy, we'd point you to a free-range sanctuary that provides its own approved feed, where the animals are free to wander off whenever they like. The one thing to avoid is feeding wild roadside kangaroos or bringing your own food, it does them more harm than good. Let them come to you and decide if they're interested."</div>
+            </div>
+          </div>
+
+          <div class="act">
+            <div class="act-top">
+              <span class="act-name">Turtle nesting &amp; hatchling viewing</span>
+              <span class="pill care">Book with care</span>
+            </div>
+            <div class="act-why">Nesting turtles and hatchlings are highly sensitive to light and disturbance. Artificial light disorients hatchlings away from the sea, and flash or close approach can cause a nesting female to abandon her nest and return to the water. Done badly it is harmful; done through a guided program it is one of the best wildlife experiences in Australia.</div>
+            <div class="act-advise">
+              <div class="al-k">What to advise if the client books it</div>
+              <div class="al-v">Book only guided, ranger-led programs that control group size, lighting and distance. Advise clients: no flash photography, no torches, stay behind the guide, and keep to the rear of the turtle at all times.</div>
+            </div>
+            <div class="act-script">
+              <div class="as-k">Suggested briefing for the client</div>
+              <div class="as-body">"Seeing turtles nest or hatch is one of the best things you can do in Australia, and because their welfare matters to us, the key is doing it on a guided, ranger-led tour rather than wandering a beach yourself. They manage the group size, lighting and distance so the turtles aren't disturbed. On the night: no flash, no torches, stay behind your guide, and keep to the back of the turtle. Get that right and it's unforgettable."</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+</main>
+
+<footer><div class="wrap">
+  <p class="foot-brand">Orange Journeys · Sustainability Hub</p>
+  <p class="foot-note">Prepared by the Orange Journeys sustainability team. Internal use only · December 2026 · Reviewed at least every 12 months.</p>
+  <p class="foot-src">Sources: EPBC Act 1999 (koala listing, Feb 2022) · NSW, Qld &amp; Vic wildlife legislation · World Animal Protection · International Fund for Animal Welfare · Griffith University · Lone Pine Koala Sanctuary · Rottnest Island Authority &amp; WA Animal Welfare Act 2002 · The Nature Conservancy Australia.</p>
+</div></footer>
 
 </body>
 </html>
