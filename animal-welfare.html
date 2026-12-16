@@ -57,6 +57,8 @@ h1,h2,h3{font-family:var(--display);font-weight:500;letter-spacing:-0.01em;line-
 @media(max-width:720px){.sec-num{font-size:40px;}}
 .sec-title{font-size:clamp(28px,4vw,38px);margin-bottom:26px;}
 .sec-body{max-width:68ch;}
+.sec-wide .sec-body{max-width:none;}
+.sec-wide .lead{max-width:68ch;}
 .lead{font-size:17px;line-height:1.7;margin-bottom:16px;color:var(--ink);}
 .lead strong{font-weight:600;}
 
@@ -101,7 +103,8 @@ h1,h2,h3{font-family:var(--display);font-weight:500;letter-spacing:-0.01em;line-
 .legal-note{font-size:14.5px;color:var(--muted);line-height:1.7;}
 
 /* activity cards (05) */
-.acts{margin-top:28px;display:flex;flex-direction:column;gap:22px;}
+.acts{margin-top:28px;display:grid;grid-template-columns:repeat(2,1fr);gap:20px;align-items:start;}
+@media(max-width:720px){.acts{grid-template-columns:1fr;}}
 .act{background:var(--surface);border:1px solid var(--hair);border-radius:16px;padding:26px 26px 24px;box-shadow:0 1px 2px rgba(26,21,16,.04),0 12px 32px rgba(26,21,16,.05);}
 .act-top{display:flex;align-items:center;gap:12px;margin-bottom:12px;flex-wrap:wrap;}
 .act-name{font-family:var(--display);font-size:22px;letter-spacing:-0.01em;line-height:1.15;flex:1;min-width:200px;}
@@ -113,9 +116,13 @@ h1,h2,h3{font-family:var(--display);font-weight:500;letter-spacing:-0.01em;line-
 .act-advise .al-k{font-size:10.5px;letter-spacing:0.1em;text-transform:uppercase;font-weight:700;color:var(--accent);margin-bottom:6px;}
 .act-advise .al-v{font-size:14px;line-height:1.65;color:var(--ink);}
 .act-advise .al-v em{font-style:italic;color:var(--muted);}
-.act-script{background:var(--paper);border:1px solid var(--hair);border-radius:10px;padding:18px 20px;}
-.act-script .as-k{font-size:10.5px;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;}
-.act-script .as-body{font-family:var(--display);font-style:italic;font-size:16.5px;line-height:1.6;color:var(--ink);}
+.act-script{background:var(--paper);border:1px solid var(--hair);border-radius:10px;overflow:hidden;}
+.act-script>summary{list-style:none;cursor:pointer;padding:14px 18px;font-size:10.5px;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);font-weight:700;display:flex;align-items:center;justify-content:space-between;gap:12px;}
+.act-script>summary::-webkit-details-marker{display:none;}
+.act-script>summary::after{content:"+";font-family:var(--body);font-size:17px;font-weight:400;color:var(--muted);line-height:1;}
+.act-script[open]>summary::after{content:"\2212";}
+.act-script>summary:hover{color:var(--ink);}
+.act-script .as-body{padding:0 18px 18px;font-family:var(--display);font-style:italic;font-size:16.5px;line-height:1.6;color:var(--ink);}
 
 footer{padding:40px 0 56px;}
 .foot-brand{font-family:var(--display);font-size:17px;color:var(--ink);margin-bottom:5px;}
@@ -277,7 +284,7 @@ footer{padding:40px 0 56px;}
     </div></div>
   </div>
 
-  <section class="sec">
+  <section class="sec sec-wide">
     <div class="sec-grid">
       <div class="sec-num">05</div>
       <div class="sec-body">
@@ -295,10 +302,10 @@ footer{padding:40px 0 56px;}
               <div class="al-k">What to advise instead</div>
               <div class="al-v">Steer clients toward seeing crocodiles in the wild, where the animal is free and the sighting is real. A guided river or wetland cruise delivers close, safe wild crocodile viewing from a boat. Frame it as the better story: a wild croc in its own river, not one in a tank.</div>
             </div>
-            <div class="act-script">
-              <div class="as-k">Suggested message to decline</div>
+            <details class="act-script">
+              <summary>Suggested message to decline</summary>
               <div class="as-body">"Thanks for asking about that one. As part of our sustainability policy and our commitment to animal welfare, Orange Journeys doesn't book the cage-style croc attractions. It's a wild animal kept in a tank purely for the photo. What I'd recommend instead is a guided river or wetland cruise where you'll see saltwater crocs in the wild, in their own habitat. It's safer, it's a genuine sighting, and honestly it's the better story to bring home."</div>
-            </div>
+            </details>
           </div>
 
           <div class="act">
@@ -311,10 +318,10 @@ footer{padding:40px 0 56px;}
               <div class="al-k">What to advise instead</div>
               <div class="al-v">Recommend a wild dolphin experience where the animals are free to come and go: boat-based wild dolphin watching, or a reputable wild-swim operator where dolphins approach the vessel on their own terms and are never fed or touched.</div>
             </div>
-            <div class="act-script">
-              <div class="as-k">Suggested message to decline</div>
+            <details class="act-script">
+              <summary>Suggested message to decline</summary>
               <div class="as-body">"I'd love to sort a dolphin experience for you, though under our animal welfare commitment we don't book the captive swim-with programs. Dolphins range huge distances in the wild, and confinement causes them real stress. The alternative I'd point you to is a wild dolphin trip, where the dolphins choose to come to the boat and aren't fed or handled. You see them behaving naturally, which is the part most people remember."</div>
-            </div>
+            </details>
           </div>
 
           <div class="act">
@@ -327,10 +334,10 @@ footer{padding:40px 0 56px;}
               <div class="al-k">What to advise if the client books it</div>
               <div class="al-v">Advise the client to crouch down to the quokka's level and let it approach on its own, keep the phone close rather than chasing for the shot, and never touch or feed it. <em>A respectful selfie from ground level gets the photo without the risk. Feeding and handling are finable on Rottnest.</em></div>
             </div>
-            <div class="act-script">
-              <div class="as-k">Suggested briefing for the client</div>
+            <details class="act-script">
+              <summary>Suggested briefing for the client</summary>
               <div class="as-body">"Quokkas are lovely and a photo is absolutely fine, just a few things we ask, in line with our animal welfare commitment, to keep them safe and keep you on the right side of the rules. Crouch down to their level and let them wander over to you rather than chasing the shot, keep your phone close, and don't touch or feed them. Feeding actually carries a fine on Rottnest, and human food makes them unwell, but a calm selfie from ground level gets you the photo every time."</div>
-            </div>
+            </details>
           </div>
 
           <div class="act">
@@ -343,10 +350,10 @@ footer{padding:40px 0 56px;}
               <div class="al-k">What to advise if the client books it</div>
               <div class="al-v">Recommend free-range sanctuaries where the venue supplies its own approved feed and the animals roam freely and can walk away. Advise clients never to feed wild kangaroos roadside or bring their own food, and to let the animal choose whether to interact.</div>
             </div>
-            <div class="act-script">
-              <div class="as-k">Suggested briefing for the client</div>
+            <details class="act-script">
+              <summary>Suggested briefing for the client</summary>
               <div class="as-body">"Feeding kangaroos can be a really nice encounter as long as it's the right setting. In keeping with our sustainability policy, we'd point you to a free-range sanctuary that provides its own approved feed, where the animals are free to wander off whenever they like. The one thing to avoid is feeding wild roadside kangaroos or bringing your own food, it does them more harm than good. Let them come to you and decide if they're interested."</div>
-            </div>
+            </details>
           </div>
 
           <div class="act">
@@ -359,10 +366,10 @@ footer{padding:40px 0 56px;}
               <div class="al-k">What to advise if the client books it</div>
               <div class="al-v">Book only guided, ranger-led programs that control group size, lighting and distance. Advise clients: no flash photography, no torches, stay behind the guide, and keep to the rear of the turtle at all times.</div>
             </div>
-            <div class="act-script">
-              <div class="as-k">Suggested briefing for the client</div>
+            <details class="act-script">
+              <summary>Suggested briefing for the client</summary>
               <div class="as-body">"Seeing turtles nest or hatch is one of the best things you can do in Australia, and because their welfare matters to us, the key is doing it on a guided, ranger-led tour rather than wandering a beach yourself. They manage the group size, lighting and distance so the turtles aren't disturbed. On the night: no flash, no torches, stay behind your guide, and keep to the back of the turtle. Get that right and it's unforgettable."</div>
-            </div>
+            </details>
           </div>
 
         </div>
