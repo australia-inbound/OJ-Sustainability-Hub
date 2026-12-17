@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kangaroo Island — Orange Journeys Destination File</title>
+<title>Kangaroo Island | Orange Journeys Destination File</title>
 <link rel="icon" type="image/png" href="favicon.png">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -64,7 +64,10 @@ section{padding:46px 0;border-top:1px solid var(--hair);scroll-margin-top:64px;}
 .s-num{font-size:12px;color:var(--accent);font-weight:600;font-variant-numeric:tabular-nums;padding-top:3px;}
 .s-title{font-family:'DM Serif Display',serif;font-weight:400;font-size:25px;letter-spacing:-0.01em;line-height:1.1;}
 
-/* field rows — label as eyebrow above value, no column */
+/* field rows, label as eyebrow above value, no column */
+.s-banner{width:100%;height:210px;border-radius:14px;overflow:hidden;margin-bottom:30px;background:var(--hair);}
+.s-banner img{width:100%;height:100%;object-fit:cover;display:block;}
+@media(max-width:680px){.s-banner{height:150px;}}
 .field{padding:15px 0;border-top:1px solid var(--hair);}
 .field:first-of-type{border-top:none;padding-top:0;}
 .field-k{font-size:10.5px;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);margin-bottom:6px;}
@@ -72,18 +75,18 @@ section{padding:46px 0;border-top:1px solid var(--hair);scroll-margin-top:64px;}
 .field-v strong{font-weight:600;}
 .field-v em{font-style:italic;}
 
-/* inline list — replaces middot soup */
+/* inline list, replaces middot soup */
 .tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px;}
 .tag{font-size:12.5px;color:var(--ink);background:#fff;border:1px solid var(--hair);border-radius:6px;padding:4px 10px;}
 
-/* callout — one accent system, spine on the left */
+/* callout, one accent system, spine on the left */
 .note{padding:14px 0 14px 18px;border-left:2px solid var(--accent);margin:6px 0;}
 .note.warn{border-left-color:var(--alert);}
 .note-k{font-size:10.5px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;color:var(--accent);margin-bottom:5px;}
 .note.warn .note-k{color:var(--alert);}
 .note-v{font-size:14px;line-height:1.6;color:var(--ink);}
 
-/* species — flat rows, no cards */
+/* species, flat rows, no cards */
 .sp{display:grid;grid-template-columns:1fr;gap:0;margin-top:4px;}
 .sp-row{display:grid;grid-template-columns:minmax(160px,1fr) 1.4fr;gap:18px;padding:11px 0;border-top:1px solid var(--hair);align-items:baseline;}
 .sp-name{font-size:14px;font-weight:600;}
@@ -126,7 +129,7 @@ footer{border-top:1px solid var(--hair);margin-top:8px;}
     </div>
 </div>
 
-<p class="deck">Australia's premier wildlife island — and a powerful story of post-bushfire recovery.</p>
+<p class="deck">Australia's premier wildlife island, and a powerful story of post-bushfire recovery.</p>
 
 <div class="meta">
   <div class="meta-item"><span class="meta-k">Country</span><span class="meta-v">Nurrungaui · Ngarrindjeri, SA</span></div>
@@ -151,35 +154,38 @@ footer{border-top:1px solid var(--hair);margin-top:8px;}
   </div>
 
   <section id="s1">
+    <div class="s-banner"><img src="ki-01-overview.jpg" alt="Remarkable Rocks on the Kangaroo Island coast" loading="lazy"></div>
     <div class="s-head"><span class="s-num">01</span><h2 class="s-title">Destination overview</h2></div>
-    <div class="field"><div class="field-k">Location &amp; size</div><div class="field-v">112 km long, 57 km wide — Australia's third largest island, 13 km off the Fleurieu Peninsula. Around 4,405 km², resident population ~4,700. One-third is protected in national parks and conservation reserves.</div></div>
-    <div class="field"><div class="field-k">Character</div><div class="field-v">One of Australia's premier nature-based destinations — extraordinary wildlife, pristine beaches, artisan food and wine, and a powerful post-bushfire recovery story. The island separated from the mainland ~10,000 years ago, producing endemic wildlife found nowhere else on Earth.</div></div>
-    <div class="field"><div class="field-k">Access</div><div class="field-v">SeaLink ferry from Cape Jervis (45 min) is the primary, preferred route — Cape Jervis is 90 min south of Adelaide. New ferries <em>Wanggami</em> and <em>Ruwi</em>, named in Ngarrindjeri, entered service in 2025. Regional Express (Rex) also flies Adelaide to Kingscote (KGC) daily.</div></div>
-    <div class="field"><div class="field-k">Best season</div><div class="field-v"><strong>Spring</strong> — wildflowers, whale calves, sea lion pups. <strong>Summer</strong> — peak, warm seas. <strong>Autumn</strong> — quiet, excellent wildlife. <strong>Winter</strong> — Southern Right Whales, few tourists, prime birdwatching.</div></div>
+    <div class="field"><div class="field-k">Location &amp; size</div><div class="field-v">112 km long, 57 km wide, Australia's third largest island, 13 km off the Fleurieu Peninsula. Around 4,405 km², resident population ~4,700. One-third is protected in national parks and conservation reserves.</div></div>
+    <div class="field"><div class="field-k">Character</div><div class="field-v">One of Australia's premier nature-based destinations, extraordinary wildlife, pristine beaches, artisan food and wine, and a powerful post-bushfire recovery story. The island separated from the mainland ~10,000 years ago, producing endemic wildlife found nowhere else on Earth.</div></div>
+    <div class="field"><div class="field-k">Access</div><div class="field-v">SeaLink ferry from Cape Jervis (45 min) is the primary, preferred route, Cape Jervis is 90 min south of Adelaide. New ferries <em>Wanggami</em> and <em>Ruwi</em>, named in Ngarrindjeri, entered service in 2025. Regional Express (Rex) also flies Adelaide to Kingscote (KGC) daily.</div></div>
+    <div class="field"><div class="field-k">Best season</div><div class="field-v"><strong>Spring</strong>, wildflowers, whale calves, sea lion pups. <strong>Summer</strong>, peak, warm seas. <strong>Autumn</strong>, quiet, excellent wildlife. <strong>Winter</strong>, Southern Right Whales, few tourists, prime birdwatching.</div></div>
     <div class="field"><div class="field-k">Governing bodies</div><div class="field-v"><div class="tags"><span class="tag">NPWS South Australia</span><span class="tag">KI Landscape Board</span><span class="tag">KI Council</span><span class="tag">Parks SA</span></div></div></div>
-    <div class="field"><div class="field-k">Legal frameworks</div><div class="field-v"><div class="tags"><span class="tag">National Parks &amp; Wildlife Act 1972 (SA)</span><span class="tag">EPBC Act 1999</span><span class="tag">Landscape SA Act 2019</span></div></div></div>
+    
   </section>
 
   <section id="s2">
+    <div class="s-banner"><img src="ki-02-country.jpg" alt="Rugged coastal heath and rocks on the Kangaroo Island coast" loading="lazy"></div>
     <div class="s-head"><span class="s-num">02</span><h2 class="s-title">Ngarrindjeri Traditional Owners</h2></div>
-    <div class="field"><div class="field-k">Traditional Owners</div><div class="field-v">Kangaroo Island is <strong>Nurrungaui</strong> to the Ngarrindjeri people — "the place of Nurrunderi," their revered creator. Their cultural, spiritual and ancestral connection to the island and its waters runs deep, and their knowledge of land, sea and sky informs conservation practice today.</div></div>
-    <div class="field"><div class="field-k">Key cultural sites</div><div class="field-v"><strong>Remarkable Rocks</strong> — creation stories of Nurrunderi. <strong>Admirals Arch</strong> — spiritual significance. <strong>Seal Bay</strong> — Pungari, the seal, an ancient being. <strong>Vivonne Bay</strong> — the story of entering the Kalowinyeri, the spirit world.</div></div>
-    <div class="field"><div class="field-k">Cultural recognition</div><div class="field-v">SeaLink's ferries <em>Wanggami</em> and <em>Ruwi</em> were named with the Ngarrindjeri Aboriginal Council through a community competition — 1,500+ entries, formal NAC approval.</div></div>
+    <div class="field"><div class="field-k">Traditional Owners</div><div class="field-v">Kangaroo Island is <strong>Nurrungaui</strong> to the Ngarrindjeri people, "the place of Nurrunderi," their revered creator. Their cultural, spiritual and ancestral connection to the island and its waters runs deep, and their knowledge of land, sea and sky informs conservation practice today.</div></div>
+    <div class="field"><div class="field-k">Key cultural sites</div><div class="field-v"><strong>Remarkable Rocks</strong>, creation stories of Nurrunderi. <strong>Admirals Arch</strong>, spiritual significance. <strong>Seal Bay</strong>, Pungari, the seal, an ancient being. <strong>Vivonne Bay</strong>, the story of entering the Kalowinyeri, the spirit world.</div></div>
+    <div class="field"><div class="field-k">Cultural recognition</div><div class="field-v">SeaLink's ferries <em>Wanggami</em> and <em>Ruwi</em> were named with the Ngarrindjeri Aboriginal Council through a community competition, 1,500+ entries, formal NAC approval.</div></div>
     <div class="note">
       <div class="note-k">Priority recommendation</div>
-      <div class="note-v">Include the Kangaroo Island Indigenous Day Tour (SeaLink + Kool Tours) in all KI itineraries. Led by Ngarrindjeri Elder Mark Koolmatrie — 2024 SA Tourism Hall of Fame inductee — it weaves cultural history with the bushfire recovery story.</div>
+      <div class="note-v">Include the Kangaroo Island Indigenous Day Tour (SeaLink + Kool Tours) in all KI itineraries. Led by Ngarrindjeri Elder Mark Koolmatrie, 2024 SA Tourism Hall of Fame inductee, it weaves cultural history with the bushfire recovery story.</div>
     </div>
   </section>
 
   <section id="s3">
+    <div class="s-banner"><img src="ki-03-sustainability.jpg" alt="A kangaroo on a coastal clifftop with native heath and the sea beyond, Kangaroo Island" loading="lazy"></div>
     <div class="s-head"><span class="s-num">03</span><h2 class="s-title">Sustainability &amp; current status</h2></div>
     <div class="note warn">
-      <div class="note-k">Black Summer bushfires · 2019–20</div>
-      <div class="note-v">~48% of the island burned — over 210,000 hectares. More than 40,000 animals killed, two lives lost, and major tourism businesses including Southern Ocean Lodge destroyed.</div>
+      <div class="note-k">Black Summer bushfires · 2019 to 2020</div>
+      <div class="note-v">~48% of the island burned, over 210,000 hectares. More than 40,000 animals killed, two lives lost, and major tourism businesses including Southern Ocean Lodge destroyed.</div>
     </div>
-    <div class="field"><div class="field-k">Recovery — five years on</div><div class="field-v">Southern Ocean Lodge reopened in 2024. The $19.5M Flinders Chase Visitor Centre opened the same year. The Wilderness Trail and Kelly Hill Conservation Park have reopened. Tourism hit a record year in 2023 and held strong through 2024.</div></div>
-    <div class="field"><div class="field-k">Current threats</div><div class="field-v"><strong>Feral cats</strong> — the primary threat to endemic wildlife; 39 removed outside the Western River Refuge fence line in 2024 alone. <strong>Invasive weeds</strong> spreading through post-fire ground. <strong>Climate change</strong> lengthening fire seasons. <strong>Visitor pressure</strong> at key sites.</div></div>
-    <div class="field"><div class="field-k">Positive programs</div><div class="field-v"><div class="tags"><span class="tag">Western River Refuge — predator-free</span><span class="tag">2,709 ha protected</span><span class="tag">50,000 plants / year</span><span class="tag">Glossy Black-Cockatoo Recovery</span><span class="tag">$8.7M DCCEEW recovery</span></div></div></div>
+    <div class="field"><div class="field-k">Recovery: five years on</div><div class="field-v">Southern Ocean Lodge reopened in 2024. The $19.5M Flinders Chase Visitor Centre opened the same year. The Wilderness Trail and Kelly Hill Conservation Park have reopened. Tourism hit a record year in 2023 and held strong through 2024.</div></div>
+    <div class="field"><div class="field-k">Current threats</div><div class="field-v"><strong>Feral cats</strong>, the primary threat to endemic wildlife; 39 removed outside the Western River Refuge fence line in 2024 alone. <strong>Invasive weeds</strong> spreading through post-fire ground. <strong>Climate change</strong> lengthening fire seasons. <strong>Visitor pressure</strong> at key sites.</div></div>
+    <div class="field"><div class="field-k">Positive programs</div><div class="field-v"><div class="tags"><span class="tag">Western River Refuge, predator-free</span><span class="tag">2,709 ha protected</span><span class="tag">50,000 plants / year</span><span class="tag">Glossy Black-Cockatoo Recovery</span><span class="tag">$8.7M DCCEEW recovery</span></div></div></div>
     <div class="note">
       <div class="note-k">Before you sell</div>
       <div class="note-v">Check Parks SA (parks.sa.gov.au) for trail or park closures before departure. The Wilderness Trail requires advance booking year-round.</div>
@@ -187,33 +193,35 @@ footer{border-top:1px solid var(--hair);margin-top:8px;}
   </section>
 
   <section id="s4">
+    <div class="s-banner"><img src="ki-04-biodiversity.jpg" alt="Australian sea lions resting on the shore" loading="lazy"></div>
     <div class="s-head"><span class="s-num">04</span><h2 class="s-title">Biodiversity &amp; environment</h2></div>
     <div class="field"><div class="field-k">Why it matters</div><div class="field-v">Separated from the mainland ~10,000 years ago, the island carries extraordinary endemism. Foxes and rabbits never established here, making it one of Australia's most intact ecological refuges.</div></div>
     <div class="field"><div class="field-k">Key wildlife</div><div class="field-v"><div class="tags"><span class="tag">Australian Sea Lions</span><span class="tag">NZ Fur Seals</span><span class="tag">Koalas</span><span class="tag">Echidnas</span><span class="tag">Little Penguins</span><span class="tag">Southern Right Whales</span><span class="tag">Leafy Sea Dragons</span><span class="tag">250+ birds</span></div></div></div>
     <div class="field">
       <div class="field-k">Species to know</div>
       <div class="sp">
-        <div class="sp-row"><div class="sp-name">Glossy Black-Cockatoo</div><div class="sp-stat"><span class="lvl endangered">Endangered</span> — 422 counted Sept 2024. The last refuge on Earth for this subspecies.</div></div>
-        <div class="sp-row"><div class="sp-name">KI Dunnart</div><div class="sp-stat"><span class="lvl endemic">Critically endangered · endemic</span> — found east of Flinders Chase for the first time in 40 years (2024).</div></div>
-        <div class="sp-row"><div class="sp-name">Australian Sea Lion</div><div class="sp-stat"><span class="lvl endangered">Endangered</span> — Seal Bay is the world's only fully accessible wild sea lion beach.</div></div>
-        <div class="sp-row"><div class="sp-name">KI Southern Emu-wren</div><div class="sp-stat"><span class="lvl endangered">Endangered · endemic</span> — severely hit by the 2019–20 fires.</div></div>
-        <div class="sp-row"><div class="sp-name">Southern Right Whale</div><div class="sp-stat">Protected — winter visitor, Jun–Oct. Keep 300 m clear.</div></div>
+        <div class="sp-row"><div class="sp-name">Glossy Black-Cockatoo</div><div class="sp-stat"><span class="lvl endangered">Endangered</span>, 422 counted Sept 2024. The last refuge on Earth for this subspecies.</div></div>
+        <div class="sp-row"><div class="sp-name">KI Dunnart</div><div class="sp-stat"><span class="lvl endemic">Critically endangered · endemic</span>, found east of Flinders Chase for the first time in 40 years (2024).</div></div>
+        <div class="sp-row"><div class="sp-name">Australian Sea Lion</div><div class="sp-stat"><span class="lvl endangered">Endangered</span>, Seal Bay is the world's only fully accessible wild sea lion beach.</div></div>
+        <div class="sp-row"><div class="sp-name">KI Southern Emu-wren</div><div class="sp-stat"><span class="lvl endangered">Endangered · endemic</span>, severely hit by the 2019 to 2020 fires.</div></div>
+        <div class="sp-row"><div class="sp-name">Southern Right Whale</div><div class="sp-stat">Protected, winter visitor, Jun to Oct. Keep 300 m clear.</div></div>
       </div>
     </div>
     <div class="note warn">
       <div class="note-k">Wildlife rules</div>
-      <div class="note-v">At Seal Bay, stay with the ranger and never approach, touch or block a sea lion's path to the water. Don't disturb Glossy Black-Cockatoo nesting areas at Baudin and Lathami during breeding season, April–October.</div>
+      <div class="note-v">At Seal Bay, stay with the ranger and never approach, touch or block a sea lion's path to the water. Don't disturb Glossy Black-Cockatoo nesting areas at Baudin and Lathami during breeding season, April to October.</div>
     </div>
   </section>
 
   <section id="s5">
+    <div class="s-banner"><img src="ki-05-transport.jpg" alt="The Kangaroo Island SeaLink ferry crossing to the island" loading="lazy"></div>
     <div class="s-head"><span class="s-num">05</span><h2 class="s-title">Getting there sustainably</h2></div>
-    <div class="field"><div class="field-k">Ferry — recommended</div><div class="field-v">SeaLink from Cape Jervis to Penneshaw (45 min) is the most sustainable and scenic route. The 2025 vessels <em>Wanggami</em> and <em>Ruwi</em> are larger and more fuel-efficient than the boats they replaced.</div></div>
-    <div class="field"><div class="field-k">By air</div><div class="field-v">Rex flies Adelaide to Kingscote (~30 min) — useful for tight itineraries or limited mobility, though the ferry is the richer, lower-carbon choice where time allows.</div></div>
-    <div class="field"><div class="field-k">On the island</div><div class="field-v">A hire car or guided tour is essential — there's no public transport. Guided tours (Exceptional KI, Kangaroo Island Odysseys, SeaLink) are the most sustainable option, consolidating movements and using local guides.</div></div>
+    <div class="field"><div class="field-k">Ferry: recommended</div><div class="field-v">SeaLink from Cape Jervis to Penneshaw (45 min) is the most sustainable and scenic route. The 2025 vessels <em>Wanggami</em> and <em>Ruwi</em> are larger and more fuel-efficient than the boats they replaced.</div></div>
+    <div class="field"><div class="field-k">By air</div><div class="field-v">Rex flies Adelaide to Kingscote (~30 min), useful for tight itineraries or limited mobility, though the ferry is the richer, lower-carbon choice where time allows.</div></div>
+    <div class="field"><div class="field-k">On the island</div><div class="field-v">A hire car or guided tour is essential, there's no public transport. Guided tours (Exceptional KI, Kangaroo Island Odysseys, SeaLink) are the most sustainable option, consolidating movements and using local guides.</div></div>
     <div class="note warn">
-      <div class="note-k">Road safety — critical</div>
-      <div class="note-v">Kangaroo Island has one of Australia's highest wildlife collision rates. Never drive at dawn, dusk or night, when kangaroos, wallabies and echidnas are active. Many hire agreements prohibit night driving — brief every client before departure.</div>
+      <div class="note-k">Road safety: critical</div>
+      <div class="note-v">Kangaroo Island has one of Australia's highest wildlife collision rates. Never drive at dawn, dusk or night, when kangaroos, wallabies and echidnas are active. Many hire agreements prohibit night driving, brief every client before departure.</div>
     </div>
   </section>
 
@@ -222,7 +230,7 @@ footer{border-top:1px solid var(--hair);margin-top:8px;}
     <div class="field"><div class="field-k">Overall</div><div class="field-v">Moderate and improving. Key wildlife experiences are accessible with planning; remote wilderness areas are not. The 2024 Flinders Chase Visitor Centre meets contemporary accessibility standards.</div></div>
     <div class="field"><div class="field-k">Seal Bay</div><div class="field-v">Boardwalk tours are wheelchair accessible. The beach-level walk crosses soft sand and is not. Book the boardwalk tour and notify Parks SA of requirements in advance.</div></div>
     <div class="field"><div class="field-k">Remarkable Rocks</div><div class="field-v">Accessible path from the car park to the viewing area; the granite itself is uneven and not wheelchair-suitable. The clifftop lookout is accessible with spectacular views.</div></div>
-    <div class="field"><div class="field-k">Ferry</div><div class="field-v">SeaLink ferries are accessible — arrange boarding assistance and accessible seating when booking. The 2025 vessels improved on previous facilities.</div></div>
+    <div class="field"><div class="field-k">Ferry</div><div class="field-v">SeaLink ferries are accessible, arrange boarding assistance and accessible seating when booking. The 2025 vessels improved on previous facilities.</div></div>
     <div class="note">
       <div class="note-k">Plan ahead</div>
       <div class="note-v">Facilities outside the main visitor sites are limited. Confirm specific requirements with each operator and Parks SA before booking any client with mobility needs.</div>
@@ -231,16 +239,16 @@ footer{border-top:1px solid var(--hair);margin-top:8px;}
   <section id="s7"><div class="s-head"><span class="s-num">07</span><h2 class="s-title">Eco-certified operators</h2></div>
     <div class="field"><div class="field-k">Certified operators in this region</div><div class="field-v">
       <div style="display:flex;flex-direction:column;gap:10px;">
-        <div style="display:flex;align-items:baseline;gap:10px;"><span class="tag" style="visibility:hidden;">OJ supplier</span><div><strong>Exceptional Kangaroo Island</strong> — <span style="color:#8A7D70;">Advanced Ecotourism · Climate Action</span></div></div>
-        <div style="display:flex;align-items:baseline;gap:10px;"><span class="tag" style="visibility:hidden;">OJ supplier</span><div><strong>Kangaroo Island Outdoor Action</strong> — <span style="color:#8A7D70;">Advanced Ecotourism · Climate Action</span></div></div>
-        <div style="display:flex;align-items:baseline;gap:10px;"><span class="tag" style="visibility:hidden;">OJ supplier</span><div><strong>Little Sahara Adventure Centre</strong> — <span style="color:#8A7D70;">Advanced Ecotourism · Climate Action</span></div></div>
-        <div style="display:flex;align-items:baseline;gap:10px;"><span class="tag" style="visibility:hidden;">OJ supplier</span><div><strong>Kangaroo Island Ocean Safari</strong> — <span style="color:#8A7D70;">Ecotourism</span></div></div>
-        <div style="display:flex;align-items:baseline;gap:10px;"><span class="tag" style="visibility:hidden;">OJ supplier</span><div><strong>Rad Ki</strong> — <span style="color:#8A7D70;">Ecotourism</span></div></div>
-        <div style="display:flex;align-items:baseline;gap:10px;"><span class="tag" style="visibility:hidden;">OJ supplier</span><div><strong>Kangaroo Island Marine Adventures</strong> — <span style="color:#8A7D70;">Nature Tourism</span></div></div>
+        <div style="display:flex;align-items:baseline;gap:10px;"><span class="tag" style="visibility:hidden;">OJ supplier</span><div><strong>Exceptional Kangaroo Island</strong>, <span style="color:#8A7D70;">Advanced Ecotourism · Climate Action</span></div></div>
+        <div style="display:flex;align-items:baseline;gap:10px;"><span class="tag" style="visibility:hidden;">OJ supplier</span><div><strong>Kangaroo Island Outdoor Action</strong>, <span style="color:#8A7D70;">Advanced Ecotourism · Climate Action</span></div></div>
+        <div style="display:flex;align-items:baseline;gap:10px;"><span class="tag" style="visibility:hidden;">OJ supplier</span><div><strong>Little Sahara Adventure Centre</strong>, <span style="color:#8A7D70;">Advanced Ecotourism · Climate Action</span></div></div>
+        <div style="display:flex;align-items:baseline;gap:10px;"><span class="tag" style="visibility:hidden;">OJ supplier</span><div><strong>Kangaroo Island Ocean Safari</strong>, <span style="color:#8A7D70;">Ecotourism</span></div></div>
+        <div style="display:flex;align-items:baseline;gap:10px;"><span class="tag" style="visibility:hidden;">OJ supplier</span><div><strong>Rad Ki</strong>, <span style="color:#8A7D70;">Ecotourism</span></div></div>
+        <div style="display:flex;align-items:baseline;gap:10px;"><span class="tag" style="visibility:hidden;">OJ supplier</span><div><strong>Kangaroo Island Marine Adventures</strong>, <span style="color:#8A7D70;">Nature Tourism</span></div></div>
       </div>
     </div></div>
-    <div class="field"><div class="field-k">Full certified-operator reference</div><div class="field-v" style="display:flex;flex-direction:column;gap:8px;"><div><a href="OJ_Certified_Operators_Reference.xlsx" download style="color:#E8631A;font-weight:600;text-decoration:none;">↓ OJ certified-operator reference (Excel)</a> <span style="color:#8A7D70;">— curated by destination, with our suppliers flagged.</span></div><div><a href="Ecotourism_Australia_Register.xlsx" download style="color:#E8631A;font-weight:600;text-decoration:none;">↓ Full Ecotourism Australia register (Excel)</a> <span style="color:#8A7D70;">— the complete national source file, updated quarterly.</span></div></div></div>
-    <div class="note"><div class="note-k">Sourcing &amp; currency</div><div class="note-v">Showing Ecotourism Australia certified operators in this region. Verified against the Ecotourism Australia register, April 2026. Certification status changes over time — confirm before booking at ecotourism.org.au. If you download either Excel file, don't keep working from a saved copy — return to the Hub and download the latest version each time, as both the OJ reference and the full Ecotourism Australia register are updated regularly.</div></div>
+    <div class="field"><div class="field-k">Full certified-operator reference</div><div class="field-v" style="display:flex;flex-direction:column;gap:8px;"><div><a href="OJ_Certified_Operators_Reference.xlsx" download style="color:#E8631A;font-weight:600;text-decoration:none;">↓ OJ certified-operator reference (Excel)</a><span style="color:#8A7D70;">, curated by destination, with our suppliers flagged.</span></div><div><a href="Ecotourism_Australia_Register.xlsx" download style="color:#E8631A;font-weight:600;text-decoration:none;">↓ Full Ecotourism Australia register (Excel)</a><span style="color:#8A7D70;">, the complete national source file, updated quarterly.</span></div></div></div>
+    <div class="note"><div class="note-k">Sourcing &amp; currency</div><div class="note-v">Showing Ecotourism Australia certified operators in this region. Verified against the Ecotourism Australia register, April 2026. Certification status changes over time, confirm before booking at ecotourism.org.au. If you download either Excel file, don't keep working from a saved copy, return to the Hub and download the latest version each time, as both the OJ reference and the full Ecotourism Australia register are updated regularly.</div></div>
   </section>
 
 
@@ -248,7 +256,7 @@ footer{border-top:1px solid var(--hair);margin-top:8px;}
 
 <footer>
   <div class="foot-inner">
-    <div class="foot-src">Sources — KI Landscape Board · Parks SA · Australian Wildlife Conservancy · BirdLife Australia · SeaLink South Australia · DCCEEW · Tourism SA · Flinders University. Reviewed at least every 12 months.</div>
+    <div class="foot-src">Sources: KI Landscape Board · Parks SA · Australian Wildlife Conservancy · BirdLife Australia · SeaLink South Australia · DCCEEW · Tourism SA · Flinders University. Reviewed at least every 12 months.</div>
     <div class="foot-meta">Orange Journeys · internal use only · June 2026</div>
   </div>
 </footer>
